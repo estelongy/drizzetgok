@@ -92,9 +92,9 @@ const FAQ = [
 
 const BeylikduzuSiviYuzGerme = () => {
   useSeo({
-    title: 'Beylikdüzü Sıvı Yüz Germe (Liquid Facelift) — Randevu | Dr. İzzet Gök',
+    title: 'Beylikdüzü Sıvı Yüz Germe: Bıçaksız | Dr. İzzet Gök',
     description:
-      'Beylikdüzü’nde sıvı yüz germe (liquid facelift): bıçaksız, cerrahisiz yüz germe. 8 nokta tekniği, botoks + dolgu. 17 yıllık hekim Dr. İzzet Gök. Ön görüşme için WhatsApp.',
+      'Ameliyatsız yüz germe: 8 nokta tekniğiyle botoks ve dolgu birlikte. Kavaklı’daki klinikte ücretsiz ön görüşme.',
     canonical: CANONICAL,
     ogImage: 'https://www.drizzetgok.com/images/og-card.jpg',
   });

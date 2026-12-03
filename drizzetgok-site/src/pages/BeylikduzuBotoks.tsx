@@ -93,9 +93,9 @@ const FAQ = [
 
 const BeylikduzuBotoks = () => {
   useSeo({
-    title: 'Beylikdüzü Botoks — Doğal Sonuç, Randevu | Dr. İzzet Gök',
+    title: 'Beylikdüzü Botoks: Donuk Değil Doğal | Dr. İzzet Gök',
     description:
-      'Beylikdüzü’nde botoks (botox): donuk değil doğal görünüm. 17 yıllık hekim Dr. İzzet Gök ile Kavaklı’daki klinikte, kişiye özel doz. Ön görüşme için WhatsApp.',
+      'Donuk yüz değil, dinlenmiş yüz. Kavaklı’daki klinikte kişiye özel doz, 17 yıllık hekim. Ücretsiz ön görüşme.',
     canonical: CANONICAL,
     ogImage: 'https://www.drizzetgok.com/images/og-card.jpg',
   });

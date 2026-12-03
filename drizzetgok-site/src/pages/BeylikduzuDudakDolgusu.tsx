@@ -93,9 +93,9 @@ const FAQ = [
 
 const BeylikduzuDudakDolgusu = () => {
   useSeo({
-    title: 'Beylikdüzü Dudak Dolgusu — Doğal Sonuç, Randevu | Dr. İzzet Gök',
+    title: 'Beylikdüzü Dudak Dolgusu: Doğal | Dr. İzzet Gök',
     description:
-      'Beylikdüzü’nde dudak dolgusu (lip filler): şişkin değil dengeli ve doğal sonuç. 17 yıllık hekim Dr. İzzet Gök ile Kavaklı’daki klinikte. Ön görüşme için WhatsApp.',
+      'Şişkin değil dengeli. Önce ölçeriz, gerekmiyorsa “gerek yok” deriz. Kavaklı’daki klinikte ücretsiz ön görüşme.',
     canonical: CANONICAL,
     ogImage: 'https://www.drizzetgok.com/images/og-card.jpg',
   });

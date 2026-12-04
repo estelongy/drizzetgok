@@ -39,6 +39,31 @@ const ARAMA_OZEL: Record<string, { title: string; description: string; keywords?
   },
 };
 
+/**
+ * Meta açıklaması — 155 karakteri aşarsa kuyruk düşer.
+ *
+ * NEDEN (ölçüldü 4 Aralık 2026): kalıp `shortDescription + sabit kuyruk`
+ * şeklindeydi. shortDescription ortalama 105, kuyruk 64 karakter; dokuz
+ * hizmet sayfasının DOKUZU da 155 sınırını aşıyordu — yani sorun tek bir
+ * sayfada değil, kalıbın kendisindeydi.
+ *
+ * shortDescription'ları kısaltmak yanlış olurdu: onlar sayfada GÖRÜNEN metin,
+ * kırpmak içeriği bozar. Düşmesi gereken, yalnız arama sonucunda yer kaplayan
+ * kuyruk. Sığıyorsa eklenir, sığmıyorsa eklenmez — bölge bilgisi zaten
+ * JSON-LD'deki areaServed alanında yazılı.
+ */
+const META_SINIRI = 155;
+
+function metaAciklama(govde: string, kuyruk: string): string {
+  const tam = `${govde}${kuyruk}`;
+  if (tam.length <= META_SINIRI) return tam;
+  if (govde.length <= META_SINIRI) return govde;
+  // Gövde tek başına bile uzunsa kelime sınırında kes — yarım kelime bırakma.
+  const kirp = govde.slice(0, META_SINIRI - 1);
+  const son = kirp.lastIndexOf(' ');
+  return `${son > META_SINIRI * 0.6 ? kirp.slice(0, son) : kirp}…`;
+}
+
 const Service = () => {
   const { slug } = useParams<{ slug: string }>();
   const service = slug ? getServiceBySlug(slug) : undefined;
@@ -74,9 +99,12 @@ const Service = () => {
     description: service
       ? ozel
         ? ozel.description
-      : yerelLanding
-        ? `${service.shortDescription} Süreç, kimlere uygun, ne kadar kalıcı — Dr. İzzet Gök anlatıyor.`
-        : `${service.shortDescription} Beylikdüzü, Bahçeşehir ve Avcılar bölgesinde Dr. İzzet Gök ile.`
+      : metaAciklama(
+          service.shortDescription,
+          yerelLanding
+            ? ' Süreç, kimlere uygun, ne kadar kalıcı — Dr. İzzet Gök anlatıyor.'
+            : ' Beylikdüzü, Bahçeşehir ve Avcılar bölgesinde Dr. İzzet Gök ile.',
+        )
       : undefined,
     canonical: service ? `https://www.drizzetgok.com/hizmetlerimiz/${service.slug}` : undefined,
     // Sayfaya özel keywords: index.html'deki genel (botoks içeren) keywords'ü ezer.

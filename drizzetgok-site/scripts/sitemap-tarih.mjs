@@ -46,7 +46,8 @@ function distDosyasi(rota) {
 /**
  * Sayfanın ANLAMLI özeti.
  *
- * İÇERİDE: başlık, meta açıklama, görünür metin ve YAPISAL VERİ (JSON-LD).
+ * İÇERİDE: başlık, meta etiketleri (description/robots/og), görünür metin,
+ * YAPISAL VERİ (JSON-LD) ve anlamlı <link> etiketleri (canonical vb.).
  * DIŞARIDA: kod ve derlemeye özgü adresler — bunlar içerik değişmeden de
  * her derlemede değişir:
  *   - <script> blokları (JSON-LD HARİÇ, aşağıya bak)
@@ -76,12 +77,22 @@ function sayfaOzeti(dosya) {
     .filter((x) => !/\.(js|css|png|jpe?g|svg|webp|ico|woff2?)/i.test(x))
     .join(' ');
 
+  // <meta> ETİKETLERİ (4 Aralık 2026, ikinci kör nokta): description ve
+  // robots bir ETİKET İÇİNDE durur, görünür metinde değil. Aşağıdaki
+  // `<[^>]+>` temizliği onları da siliyordu — dokuz hizmet sayfasının meta
+  // açıklaması kısaldı ve betik yine "içerik değişmemiş" dedi. Arama
+  // sonucunda insanın okuduğu iki satırdan biri o açıklamadır.
+  const metalar = [...ham.matchAll(/<meta[^>]*>/gi)]
+    .map((m) => m[0])
+    .filter((x) => /name=["'](description|robots|keywords)["']|property=["']og:/i.test(x))
+    .join(' ');
+
   let h = ham;
   h = h.replace(/<script[\s\S]*?<\/script>/gi, '');
   h = h.replace(/<style[\s\S]*?<\/style>/gi, '');
   h = h.replace(/(href|src)="[^"]*"/gi, '');   // hash'li asset adları
   h = h.replace(/<[^>]+>/g, ' ');               // etiketleri at, metni tut
-  h = `${h} ${jsonld} ${linkler}`.replace(/\s+/g, ' ').trim();
+  h = `${h} ${jsonld} ${linkler} ${metalar}`.replace(/\s+/g, ' ').trim();
 
   return createHash('sha1').update(h).digest('hex').slice(0, 16);
 }

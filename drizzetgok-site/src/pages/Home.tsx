@@ -35,9 +35,20 @@ const SECTION_SEO: Record<string, { title: string; description: string; canonica
   },
 };
 
+// ANA SAYFA METASI — ölçüldü 4 Aralık 2026.
+//
+// Eski başlık 96, açıklaması 230 karakterdi; Google ikisini de kesiyordu.
+// Kesilen yer tam da tıklatan yerdi: insan "17 yıllık deneyim" ve "ücretsiz
+// konsültasyon"u hiç görmüyordu, onun yerine ilçe listesinin ilk yarısını
+// görüyordu.
+//
+// İlçe listesi (12 ilçe) kaldırıldı. Kelime doldurma Google'da yıllardır
+// işe yaramıyor, ama vitrinin tamamını yiyordu. Hizmet bölgesi zaten
+// JSON-LD'deki areaServed alanında yazılı — Google oradan okur, insanın
+// vitrinini işgal etmeden.
 const DEFAULT_SEO = {
-  title: 'Dr. İzzet Gök | Beylikdüzü, Bahçeşehir, Avcılar Medikal Estetik — Botoks, Dolgu, Mezoterapi, PRP',
-  description: 'Beylikdüzü, Bahçeşehir, Başakşehir, Avcılar, Esenyurt, Yakuplu, Büyükçekmece, Küçükçekmece ile Kocaeli (Gebze, Darıca, Çayırova, Dilovası) bölgelerine hizmet veren medikal estetik kliniği. 17 yıllık deneyim. Ücretsiz konsültasyon.',
+  title: 'Dr. İzzet Gök | Beylikdüzü Medikal Estetik Hekimi',
+  description: 'Botoks, dolgu, dudak dolgusu ve mezoterapide 17 yıllık deneyim. Doğal sonuç, kişiye özel plan. Beylikdüzü Kavaklı’da ücretsiz ön görüşme.',
   canonical: 'https://www.drizzetgok.com/',
 };
 

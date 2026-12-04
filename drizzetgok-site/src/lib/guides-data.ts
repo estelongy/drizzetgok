@@ -25,7 +25,17 @@ export type GuideData = {
   excerpt: string;        // meta description + hero alt metin
   heroEyebrow: string;    // hero üst etiket (ör. "Medikal Estetik Rehberi")
   readingMinutes: number;
-  updated: string;        // ISO tarih
+  updated: string;        // ISO tarih — yazının İLK yayın günü (datePublished)
+  /**
+   * İçeriğin SON gerçekten değiştiği gün (dateModified). Yoksa `updated` kullanılır.
+   *
+   * NEDEN AYRI (4 Aralık 2026): JSON-LD'de datePublished ve dateModified aynı
+   * alandan geliyordu. Bir yazıyı güncelleyince yayın tarihi de değişiyordu —
+   * Google'a "bu yazı bugün yazıldı" demek oluyordu. Google ikisini ayrı okur:
+   * biri yazının yaşı, öteki güncelliği. Aynı değeri vermek ikisini de
+   * değersizleştirir.
+   */
+  revised?: string;
   relatedServiceSlug?: string; // ilgili hizmet sayfası slug'ı
   relatedGuides?: string[];    // iç linkleme — ilgili rehber slug'ları (konu kümesi); boşsa aynı kategoriden otomatik
   color: string;          // tailwind gradient (hizmetle uyumlu)

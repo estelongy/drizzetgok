@@ -37,7 +37,7 @@
       "dest": "/410.html"
     },
     {
-      "src": "/(anasayfa|hakkimda|hizmetler|sss|iletisim)/?",
+      "src": "/(anasayfa|hakkimda|hizmetler|sss|iletisim|gizlilik)/?",
       "dest": "/index.html"
     },
     {

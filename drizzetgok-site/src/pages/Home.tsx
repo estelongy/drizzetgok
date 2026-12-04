@@ -19,17 +19,17 @@ const SECTION_SEO: Record<string, { title: string; description: string; canonica
     canonical: 'https://www.drizzetgok.com/hakkimda',
   },
   hizmetler: {
-    title: 'Hizmetler — Botoks, Dolgu, Dudak Dolgusu, Sıvı Yüz Germe, Mezoterapi | Dr. İzzet Gök',
+    title: 'Hizmetler: Botoks, Dolgu, Mezoterapi | Dr. İzzet Gök',
     description: 'Beylikdüzü\'nde botoks (botox / Btx), yüz dolgu (filler), dudak dolgusu, sıvı yüz germe, full face estetik, mezoterapi, PRP ve cilt bakımı uygulamaları. Tüm medikal estetik hizmetlerin detayı.',
     canonical: 'https://www.drizzetgok.com/hizmetler',
   },
   iletisim: {
-    title: 'İletişim & Randevu — Dr. İzzet Gök Beylikdüzü Medikal Estetik',
+    title: 'İletişim ve Randevu | Dr. İzzet Gök Beylikdüzü',
     description: 'Dr. İzzet Gök kliniğine WhatsApp, telefon veya kliniğe gelerek ulaşabilir, ücretsiz konsültasyon randevusu alabilirsiniz. Beylikdüzü, İstanbul. Pazartesi-Cumartesi 10:00-18:00.',
     canonical: 'https://www.drizzetgok.com/iletisim',
   },
   sss: {
-    title: 'Sıkça Sorulan Sorular — Botoks, Dolgu, Mezoterapi | Dr. İzzet Gök',
+    title: 'Sıkça Sorulan Sorular | Dr. İzzet Gök',
     description: 'Botoks etki süresi, dolgu ağrılı mı, konsültasyon ücretli mi gibi medikal estetik hakkında sıkça sorulan soruların cevapları. Dr. İzzet Gök Beylikdüzü.',
     canonical: 'https://www.drizzetgok.com/sss',
   },

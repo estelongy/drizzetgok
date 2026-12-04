@@ -346,7 +346,7 @@ const BeylikduzuSiviYuzGerme = () => {
               </div>
               <div className="flex items-center gap-3">
                 <Clock className="w-6 h-6 text-emerald-500 flex-shrink-0" />
-                <p className="text-base text-slate-700">Pazartesi–Cumartesi: 10:00 – 18:00</p>
+                <p className="text-base text-slate-700">Pazartesi–Cumartesi: 08:30 – 20:00</p>
               </div>
             </div>
             <a href={MAPS_URL} target="_blank" rel="noopener noreferrer"

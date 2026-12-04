@@ -33,7 +33,7 @@ const Contact = () => {
     {
       icon: <Clock className="w-6 h-6" />,
       title: 'Çalışma Saatleri',
-      content: 'Pazartesi-Cumartesi: 10:00 - 18:00',
+      content: 'Pazartesi-Cumartesi: 08:30 - 20:00',
       href: null
     }
   ];

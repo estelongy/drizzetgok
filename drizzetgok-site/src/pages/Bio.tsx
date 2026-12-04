@@ -97,7 +97,7 @@ const Bio = () => {
           </div>
           <div className="flex items-center gap-3 text-slate-700">
             <Clock className="w-5 h-5 text-emerald-500" />
-            <span>Pazartesi-Cumartesi: 10:00 - 18:00</span>
+            <span>Pazartesi-Cumartesi: 08:30 - 20:00</span>
           </div>
         </div>
 

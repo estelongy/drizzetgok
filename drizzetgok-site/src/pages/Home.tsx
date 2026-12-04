@@ -25,7 +25,7 @@ const SECTION_SEO: Record<string, { title: string; description: string; canonica
   },
   iletisim: {
     title: 'İletişim ve Randevu | Dr. İzzet Gök Beylikdüzü',
-    description: 'Dr. İzzet Gök kliniğine WhatsApp, telefon veya kliniğe gelerek ulaşabilir, ücretsiz konsültasyon randevusu alabilirsiniz. Beylikdüzü, İstanbul. Pazartesi-Cumartesi 10:00-18:00.',
+    description: 'Dr. İzzet Gök kliniğine WhatsApp, telefon veya kliniğe gelerek ulaşabilir, ücretsiz konsültasyon randevusu alabilirsiniz. Beylikdüzü, İstanbul. Pazartesi-Cumartesi 08:30-20:00.',
     canonical: 'https://www.drizzetgok.com/iletisim',
   },
   sss: {

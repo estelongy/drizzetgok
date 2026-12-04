@@ -10,6 +10,7 @@ import GuideList from './pages/GuideList';
 import BeylikduzuDudakDolgusu from './pages/BeylikduzuDudakDolgusu';
 import BeylikduzuBotoks from './pages/BeylikduzuBotoks';
 import BeylikduzuSiviYuzGerme from './pages/BeylikduzuSiviYuzGerme';
+import Gizlilik from './pages/Gizlilik';
 import NotFound from './pages/NotFound';
 
 // gtag global (Google Ads gtag.js index.html'de yüklenir).
@@ -106,6 +107,7 @@ function App() {
         <Route path="/beylikduzu-dudak-dolgusu" element={<BeylikduzuDudakDolgusu />} />
         <Route path="/beylikduzu-botoks" element={<BeylikduzuBotoks />} />
         <Route path="/beylikduzu-sivi-yuz-germe" element={<BeylikduzuSiviYuzGerme />} />
+        <Route path="/gizlilik" element={<Gizlilik />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Analytics />

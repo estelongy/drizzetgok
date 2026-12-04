@@ -256,6 +256,7 @@ const Contact = () => {
               <Link to="/hizmetler" className="text-slate-600 hover:text-emerald-600 transition-colors">Hizmetler</Link>
               <Link to="/iletisim" className="text-slate-600 hover:text-emerald-600 transition-colors">İletişim</Link>
               <Link to="/pages/bio" className="text-slate-600 hover:text-emerald-600 transition-colors">Linkler</Link>
+              <Link to="/gizlilik" className="text-slate-600 hover:text-emerald-600 transition-colors">Gizlilik</Link>
             </div>
 
             {/* Copyright */}

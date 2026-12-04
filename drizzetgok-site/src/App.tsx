@@ -32,17 +32,53 @@ function ScrollToTop() {
   return null;
 }
 
-// Google Ads dönüşüm izleme: herhangi bir WhatsApp/Randevu (wa.me) linkine tıklama
-// dönüşüm olarak gönderilir. Tek global dinleyici tüm butonları kapsar (11 dosyaya
-// dokunmadan); capture aşamasında yakalanır, böylece yeni sekme açılmadan önce çalışır.
+// İLETİŞİM TIKLAMALARI — Google Ads dönüşümü + GA4 olayı.
+//
+// Tek global dinleyici 25'ten fazla butonu kapsar; yeni bir WhatsApp/telefon
+// linki eklendiğinde kendiliğinden sayılır. Capture aşamasında yakalanır,
+// böylece yeni sekme açılmadan önce çalışır.
+//
+// NEDEN GA4 DE EKLENDİ (4 Aralık 2026): GA4 bağlandığında gelen tek olay
+// page_view'dı. Yani site "kaç kişi geldi"yi biliyor, "kaç kişi iletişime
+// geçti"yi bilmiyordu. Reklam parasının karşılığı tam olarak o ikinci sayıdır:
+// hangi sayfanın hasta getirdiğini onsuz ölçmek imkânsız. Başlık düzeltmesi
+// tıklamayı artırır, ama tıklama hastaya dönüşüyor mu — ancak burası söyler.
+//
+// Ads dönüşümü yalnız WhatsApp'ta kalıyor: kampanya o eylem üzerine kurulu ve
+// dönüşüm tanımını genişletmek reklam optimizasyonunu bozar. Telefon ve konum
+// GA4'te ayrı olay olarak durur, oradan okunur.
+//
+// Doktortakvimi 4 Aralık 2026'da kaldırıldı (kurucu kararı) — hem bu listeden
+// hem Bio sayfasından. Randevu artık WhatsApp ve telefon üzerinden gider.
+const ILETISIM_KANALLARI: { sec: string; olay: string }[] = [
+  { sec: 'a[href*="wa.me/"]', olay: 'whatsapp_tikla' },
+  { sec: 'a[href^="tel:"]', olay: 'telefon_tikla' },
+  { sec: 'a[href*="maps.app.goo.gl"], a[href*="google.com/maps"]', olay: 'konum_tikla' },
+];
+
 function ConversionTracker() {
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
       const target = e.target as HTMLElement | null;
-      const link = target?.closest?.('a[href*="wa.me/"]');
-      if (!link) return;
-      if (typeof window.gtag === 'function') {
-        window.gtag('event', 'conversion', { send_to: 'AW-18433594915/AOtYCJGmzvAcEKOs6dVE' });
+      if (!target?.closest) return;
+
+      for (const { sec, olay } of ILETISIM_KANALLARI) {
+        const link = target.closest(sec) as HTMLAnchorElement | null;
+        if (!link) continue;
+
+        if (typeof window.gtag === 'function') {
+          // GA4: hangi sayfadan tıklandığı da gider — "hangi sayfa hasta
+          // getiriyor" sorusunun cevabı bu alanda.
+          window.gtag('event', olay, {
+            sayfa: window.location.pathname,
+            baglanti_metni: (link.textContent || '').trim().slice(0, 60),
+          });
+          // Google Ads dönüşümü: yalnız WhatsApp (kampanya bunun üzerine kurulu).
+          if (olay === 'whatsapp_tikla') {
+            window.gtag('event', 'conversion', { send_to: 'AW-18433594915/AOtYCJGmzvAcEKOs6dVE' });
+          }
+        }
+        return; // bir tıklama tek kanala sayılır
       }
     };
     document.addEventListener('click', onClick, true);

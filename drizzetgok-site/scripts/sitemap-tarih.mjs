@@ -46,20 +46,43 @@ function distDosyasi(rota) {
 /**
  * Sayfanın ANLAMLI özeti.
  *
- * Dışarıda bırakılanlar, hepsi içerikten bağımsız olarak her derlemede değişir
- * ya da değişebilir:
- *   - <script> ve <style> blokları (bundle hash'leri)
- *   - asset yolları (index-CNCma_ww.js gibi)
- * İçeride kalan: başlık, meta açıklama, görünür metin. İnsanın gördüğü şey.
+ * İÇERİDE: başlık, meta açıklama, görünür metin ve YAPISAL VERİ (JSON-LD).
+ * DIŞARIDA: kod ve derlemeye özgü adresler — bunlar içerik değişmeden de
+ * her derlemede değişir:
+ *   - <script> blokları (JSON-LD HARİÇ, aşağıya bak)
+ *   - <style> blokları
+ *   - hash'li asset yolları (index-CNCma_ww.js gibi)
+ *
+ * JSON-LD NEDEN İÇERİDE (4 Aralık 2026): ilk sürüm bütün <script> bloklarını
+ * siliyordu ve yapısal veri de onların içinde. O gün doktortakvimi kaldırıldı,
+ * 27 sayfanın sameAs alanından çıktı ve betik "içerik değişmemiş" dedi —
+ * Google'a "bu doktorun resmi profili" diye bildirilen bir alan değişmişti,
+ * ölçüm körlemesine kaçırdı. Yapısal veri Google için görünür metin kadar
+ * önemlidir; artık özete giriyor.
  */
 function sayfaOzeti(dosya) {
   if (!existsSync(dosya)) return null;
-  let h = readFileSync(dosya, 'utf8');
+  const ham = readFileSync(dosya, 'utf8');
+
+  // Yapısal veriyi ÖNCE ayır — script temizliğinde kaybolmasın.
+  const jsonld = [...ham.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)]
+    .map((m) => m[1].replace(/\s+/g, ' ').trim())
+    .join(' ');
+
+  // <link> etiketlerinin rel+href'i de anlamlı (canonical, dns-prefetch,
+  // alternate). Asset linkleri hash taşır, onlar aşağıda elenir.
+  const linkler = [...ham.matchAll(/<link[^>]*>/gi)]
+    .map((m) => m[0])
+    .filter((x) => !/\.(js|css|png|jpe?g|svg|webp|ico|woff2?)/i.test(x))
+    .join(' ');
+
+  let h = ham;
   h = h.replace(/<script[\s\S]*?<\/script>/gi, '');
   h = h.replace(/<style[\s\S]*?<\/style>/gi, '');
   h = h.replace(/(href|src)="[^"]*"/gi, '');   // hash'li asset adları
   h = h.replace(/<[^>]+>/g, ' ');               // etiketleri at, metni tut
-  h = h.replace(/\s+/g, ' ').trim();
+  h = `${h} ${jsonld} ${linkler}`.replace(/\s+/g, ' ').trim();
+
   return createHash('sha1').update(h).digest('hex').slice(0, 16);
 }
 

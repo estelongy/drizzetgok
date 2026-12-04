@@ -325,9 +325,15 @@ export const GUIDES: GuideData[] = [
     slug: 'terleme-botoksu',
     category: 'Botoks',
     title: 'Terleme Botoksu (Hiperhidroz): Bölgelere Göre Tedavi Rehberi',
-    metaTitle: 'Terleme Botoksu (Hiperhidroz) | Dr. İzzet Gök',
+    // ARAMA DİLİ — ölçüldü 4 Aralık 2026. Sayfa doğru konuları ANLATIYOR ama
+    // insanın yazdığı kelimelerle değil: "avuç içi" diye yazılmış, insanlar
+    // "el botoksu" arıyor (31 gösterim). Küme: terleme botoksu 32 · el botoksu 31 ·
+    // el terleme botoksu 13 · avuç içi botoks 12 · ayak terleme botoksu 7 ·
+    // hiperhidroz botoks 7 — hepsi sıfır tık, sıra 19-81. Buna karşılık
+    // "ankara terleme botoksu" 4 tık getiriyor: konu tutuyor, sayfa görünmüyor.
+    metaTitle: 'Terleme Botoksu: El, Koltuk Altı, Ayak | Dr. İzzet Gök',
     excerpt:
-      'Aşırı terleme botoksla nasıl durur? Koltuk altı, avuç içi ve ayak tabanı için etki süresi ve sık sorulanlar.',
+      'Aşırı terleme (hiperhidroz) botoksla durur mu? El ve avuç içi, koltuk altı, ayak tabanı — etki süresi, uygulama ve sık sorulanlar.',
     heroEyebrow: 'Medikal Estetik Rehberi',
     readingMinutes: 9,
     updated: '2026-06-19',

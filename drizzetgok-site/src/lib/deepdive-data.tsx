@@ -9,9 +9,13 @@ export const DOGAL_ESTETIK_DEEPDIVE: DeepDiveSection[] = [
     title: 'Güzellik Algısı Nasıl Oluşur?',
     matchHeading: '1. Güzellik nasıl algılanır?',
     ready: true,
-    metaTitle: 'Güzellik Algısı Nasıl Oluşur? Bilimsel Bir Bakış | Dr. İzzet Gök',
+    // Ölçüldü 4 Aralık 2026: "güzellik algısı" 82 gös · "güzellik algısı nedir" 39 ·
+    // "güzellik algım ne demek" 16 — toplam 137 gösterim, sıra 8, SIFIR tık.
+    // Eski başlık 64 karakterdi, Google kesiyordu ve kesilen yer markaydı.
+    // "Bilimsel Bir Bakış" da tıklatmıyor: vaat değil, etiket.
+    metaTitle: 'Güzellik Algısı: Beyin Bir Yüzü Neden Güzel Bulur?',
     excerpt:
-      'Beyin bir yüzü neden "güzel" bulur? Güzellik algısının fiziksel özelliklerle nasıl başlayıp beyinde nasıl anlam kazandığına bilimsel bir bakış.',
+      'Beyin bir yüzü 100 milisaniyede yargılıyor. Simetri, cilt ve tanıdıklık — güzellik algısının arkasındaki dört katman.',
     body: (
       <>
         <p className="text-lg text-slate-600 mb-6">

@@ -288,7 +288,7 @@
         <span>Hemen Ara</span>
       </a>
       
-      <a href="https://maps.google.com/?q=Beylikdüzü,İstanbul" target="_blank" rel="noopener" class="link-btn btn-map">
+      <a href="https://maps.app.goo.gl/RfHDaLXdCgXaqbvo8" target="_blank" rel="noopener" class="link-btn btn-map">
         <div class="icon">
           <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
@@ -352,5 +352,27 @@
       <p>Tüm hakları saklıdır.</p>
     </div>
   </div>
+  <!-- ÖLÇÜM. Bu sayfa Instagram bio kartı; buradan gelen WhatsApp/telefon
+       tıklaması daha önce HİÇBİR YERDE sayılmıyordu, yani sosyalin getirdiği
+       iş ölçülemiyordu. Arama kampanyası 464-586-1144, P.Max 337-546-4642
+       hesabında: iki etiket de yapılandırılır, tık hangi hesaptan geldiyse
+       dönüşüm orada sayılsın. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8B3JE77Y8P"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-8B3JE77Y8P');
+    gtag('config', 'AW-18433594915');
+    gtag('config', 'AW-17990373188');
+    document.addEventListener('click', function(e){
+      var a = e.target.closest && e.target.closest('a[href*="wa.me/"], a[href^="tel:"]');
+      if (a && typeof gtag === 'function') {
+        gtag('event', 'conversion', { send_to: 'AW-18433594915/AOtYCJGmzvAcEKOs6dVE' });
+        gtag('event', 'conversion', { send_to: 'AW-17990373188/7VMKCPeN0oYcEMSevYJD' });
+      }
+    }, true);
+  </script>
+
 </body>
 </html>

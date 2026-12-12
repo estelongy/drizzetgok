@@ -25,6 +25,10 @@
       "dest": "/dudak-dolgusu-randevu.html"
     },
     {
+      "src": "/mezoterapi-randevu/?",
+      "dest": "/mezoterapi-randevu.html"
+    },
+    {
       "src": "/pages/bio/?",
       "dest": "/pages/bio.html"
     },

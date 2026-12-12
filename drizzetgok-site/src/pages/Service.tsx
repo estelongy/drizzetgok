@@ -27,6 +27,27 @@ const LOCAL_LANDING: Record<string, { to: string; title: string }> = {
 // gösterir. Burası o ölçümün sayfaya döndüğü yer; her satırın yanında hangi
 // aramadan geldiği yazılı, böylece ileride "bu niye böyle" sorusu cevapsız kalmaz.
 const ARAMA_OZEL: Record<string, { title: string; description: string; keywords?: string[] }> = {
+  // "beylikdüzü dolgu" — 91 gösterim, SIFIR tık, sıra 10-12 (90 gün, 12 Ara 2026).
+  // Başlık yalnız "Dolgu" diyordu: arayan hangi dolgu olduğunu anlamıyor, tıklamıyor.
+  // Yüz/dudak ayrımı ve kalıcılık sorusu başlığa taşındı.
+  dolgu: {
+    title: 'Yüz Dolgusu Beylikdüzü: Hangi Bölge, Kaç Ay Kalır | Dr. İzzet Gök',
+    description: 'Elmacık, çene, dudak ve nazolabial dolgu. Hyalüronik asit, geri dönüşümlü, 9-18 ay kalıcı. Beylikdüzü Kavaklı’da Dr. İzzet Gök ile.',
+    keywords: ['yüz dolgusu beylikdüzü', 'beylikdüzü dolgu', 'elmacık dolgusu', 'çene dolgusu',
+               'nazolabial dolgu', 'hyalüronik asit dolgu', 'dr izzet gök'],
+  },
+
+  // "beylikdüzü botoks" — 287 gösterim, 1 tık, sıra 10 (90 gün, 12 Ara 2026).
+  // En çok görünüp en az tıklanan hizmet sayfası. Yerel landing ayrı duruyor
+  // (LOCAL_LANDING), bu sayfa bilgi niyetine cevap verir: "donuk yapar mı",
+  // "kaç ay gider" — ölçümde bu iki soru arama kuyruğunda tekrarlıyor.
+  botoks: {
+    title: 'Botoks: Kaç Ay Gider, Donuk Yapar mı? | Dr. İzzet Gök',
+    description: 'Alın, kaş arası ve kaz ayağı botoksu. Kişiye özel doz, 4-6 ay etki, ifadeyi dondurmadan. 17 yıllık hekim deneyimiyle Beylikdüzü’nde.',
+    keywords: ['botoks nedir', 'botoks kaç ay gider', 'botoks donuk yapar mı', 'alın botoksu',
+               'kaz ayağı botoksu', 'masseter botoks', 'dr izzet gök'],
+  },
+
   // "beylikdüzü saç mezoterapi" — 279 gösterim, SIFIR tık, sıra 12 (28 gün, 4 Ara 2026).
   // Sitenin en çok görünen ikinci araması. Sayfa saç mezoterapisini İÇERİYOR
   // (features listesinde) ama başlık/açıklama hiç saçtan söz etmiyordu: insan

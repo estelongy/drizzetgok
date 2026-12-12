@@ -316,12 +316,17 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    // Arama kampanyasi 464-586-1144 hesabinda, P.Max 337-546-4642'de.
+    // Her tiklama kendi hesabina sayilsin diye IKI etiket de yapilandirilir;
+    // yoksa Arama kampanyasi "0 donusum" gorur ve akilli teklif ogrenemez.
     gtag('config', 'AW-18433594915');
+    gtag('config', 'AW-17990373188');
     // WhatsApp tıklamalarını dönüşüm olarak say
     document.addEventListener('click', function(e){
       var a = e.target.closest && e.target.closest('a[href*="wa.me/"]');
       if (a && typeof gtag === 'function') {
         gtag('event', 'conversion', { send_to: 'AW-18433594915/AOtYCJGmzvAcEKOs6dVE' });
+        gtag('event', 'conversion', { send_to: 'AW-17990373188/7VMKCPeN0oYcEMSevYJD' });
       }
     }, true);
   </script>

@@ -883,7 +883,7 @@ export const GUIDES: GuideData[] = [
     slug: 'dudak-dolgusu',
     category: 'Dolgu',
     title: 'Dudak Dolgusu: Doğal Sonuç, Süreç ve Güvenlik Rehberi',
-    metaTitle: 'Lip Filler (Dudak Dolgusu) Nedir, Kaç Ay Gider? | Dr. İzzet Gök',
+    metaTitle: 'Dudak Dolgusu Nedir, Kaç Ay Gider? | Beylikdüzü Dr. İzzet Gök',
     excerpt:
       'Dudak dolgusu nasıl yapılır, kaç ay kalır, geri alınır mı? Doğru miktar ve sırıtmayan sonuç için bilmeniz gerekenler.',
     heroEyebrow: 'Medikal Estetik Rehberi',

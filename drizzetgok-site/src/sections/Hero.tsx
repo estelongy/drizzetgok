@@ -26,7 +26,7 @@ const Hero = () => {
             </h1>
             
             <p className="text-lg text-slate-600 mb-8 max-w-xl mx-auto lg:mx-0">
-              Medikal estetik alanında 17 yıllık deneyimle, etik ve doğal yaklaşımla 
+              Medikal estetik alanında 18 yıllık deneyimle, etik ve doğal yaklaşımla 
               güzelliğinizi ön plana çıkarıyoruz. Size özel tedavi planları ile 
               sağlıklı ve doğal bir görünüm elde edin.
             </p>

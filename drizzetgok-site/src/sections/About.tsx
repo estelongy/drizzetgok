@@ -43,7 +43,7 @@ const About = () => {
             Estetikte <span className="text-emerald-500">Etik ve Doğal</span> Yaklaşım
           </h2>
           <p className="text-lg text-slate-600 max-w-3xl mx-auto">
-            17 yıllık medikal estetik deneyimimle, her hastama özel çözümler sunuyor. 
+            18 yıllık medikal estetik deneyimimle, her hastama özel çözümler sunuyor. 
             Amacım, doğal güzelliğinizi ön plana çıkarırken sağlığınızı korumak.
           </p>
         </div>
@@ -106,7 +106,7 @@ const About = () => {
                   <source srcSet="/images/dr-portrait.webp" type="image/webp" />
                   <img
                     src="/images/dr-portrait.jpg"
-                    alt="Dr. İzzet Gök — Beylikdüzü Medikal Estetik Hekimi, 17 yıllık deneyim"
+                    alt="Dr. İzzet Gök — Beylikdüzü Medikal Estetik Hekimi, 18 yıllık deneyim"
                     className="w-full h-full object-cover"
                     width="800"
                     height="1000"

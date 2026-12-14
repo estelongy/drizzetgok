@@ -43,7 +43,7 @@ const ARAMA_OZEL: Record<string, { title: string; description: string; keywords?
   // "kaç ay gider" — ölçümde bu iki soru arama kuyruğunda tekrarlıyor.
   botoks: {
     title: 'Botoks: Kaç Ay Gider, Donuk Yapar mı? | Dr. İzzet Gök',
-    description: 'Alın, kaş arası ve kaz ayağı botoksu. Kişiye özel doz, 4-6 ay etki, ifadeyi dondurmadan. 17 yıllık hekim deneyimiyle Beylikdüzü’nde.',
+    description: 'Alın, kaş arası ve kaz ayağı botoksu. Kişiye özel doz, 4-6 ay etki, ifadeyi dondurmadan. 18 yıllık hekim deneyimiyle Beylikdüzü’nde.',
     keywords: ['botoks nedir', 'botoks kaç ay gider', 'botoks donuk yapar mı', 'alın botoksu',
                'kaz ayağı botoksu', 'masseter botoks', 'dr izzet gök'],
   },

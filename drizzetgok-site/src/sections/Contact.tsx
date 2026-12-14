@@ -82,7 +82,7 @@ const Contact = () => {
               <source srcSet="/images/dr-fullbody.webp" type="image/webp" />
               <img
                 src="/images/dr-fullbody.jpg"
-                alt="Dr. İzzet Gök kliniğinde — etik ve doğal yaklaşım, 17 yıllık deneyim"
+                alt="Dr. İzzet Gök kliniğinde — etik ve doğal yaklaşım, 18 yıllık deneyim"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 width="800"
                 height="1000"

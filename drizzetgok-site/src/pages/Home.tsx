@@ -15,7 +15,7 @@ interface HomeProps {
 const SECTION_SEO: Record<string, { title: string; description: string; canonical: string }> = {
   hakkimda: {
     title: 'Hakkımda — Dr. İzzet Gök | Beylikdüzü Medikal Estetik Hekimi',
-    description: '17 yıllık medikal estetik deneyimi, etik ve doğal yaklaşımıyla Beylikdüzü\'nde hizmet veren Dr. İzzet Gök hakkında detaylı bilgi. Felsefemiz ve uzmanlık alanlarımız.',
+    description: '18 yıllık medikal estetik deneyimi, etik ve doğal yaklaşımıyla Beylikdüzü\'nde hizmet veren Dr. İzzet Gök hakkında detaylı bilgi. Felsefemiz ve uzmanlık alanlarımız.',
     canonical: 'https://www.drizzetgok.com/hakkimda',
   },
   hizmetler: {
@@ -31,14 +31,19 @@ const SECTION_SEO: Record<string, { title: string; description: string; canonica
   sss: {
     title: 'Sıkça Sorulan Sorular | Dr. İzzet Gök',
     description: 'Botoks etki süresi, dolgu ağrılı mı, konsültasyon ücretli mi gibi medikal estetik hakkında sıkça sorulan soruların cevapları. Dr. İzzet Gök Beylikdüzü.',
-    canonical: 'https://www.drizzetgok.com/sss',
+    // /sss ayrı sayfa DEĞİL: <Home section="sss" />, yani ana sayfanın kendisi.
+    // Ölçüldü 14 Aralık: /sss 168.699 karakter, / 167.027 — fark %1. Google kopya
+    // sayıp dizine almıyordu ("URL is unknown to Google"). Canonical ana sayfaya
+    // çevrildi ve sitemap'ten çıkarıldı; adres çalışmaya devam eder, menüden
+    // SSS bölümüne gidilir, ama dizinde tek sayfa olarak ana sayfa kalır.
+    canonical: 'https://www.drizzetgok.com/',
   },
 };
 
 // ANA SAYFA METASI — ölçüldü 4 Aralık 2026.
 //
 // Eski başlık 96, açıklaması 230 karakterdi; Google ikisini de kesiyordu.
-// Kesilen yer tam da tıklatan yerdi: insan "17 yıllık deneyim" ve "ücretsiz
+// Kesilen yer tam da tıklatan yerdi: insan "18 yıllık deneyim" ve "ücretsiz
 // konsültasyon"u hiç görmüyordu, onun yerine ilçe listesinin ilk yarısını
 // görüyordu.
 //
@@ -48,7 +53,7 @@ const SECTION_SEO: Record<string, { title: string; description: string; canonica
 // vitrinini işgal etmeden.
 const DEFAULT_SEO = {
   title: 'Dr. İzzet Gök | Beylikdüzü Medikal Estetik Hekimi',
-  description: 'Botoks, dolgu, dudak dolgusu ve mezoterapide 17 yıllık deneyim. Doğal sonuç, kişiye özel plan. Beylikdüzü Kavaklı’da ücretsiz ön görüşme.',
+  description: 'Botoks, dolgu, dudak dolgusu ve mezoterapide 18 yıllık deneyim. Doğal sonuç, kişiye özel plan. Beylikdüzü Kavaklı’da ücretsiz ön görüşme.',
   canonical: 'https://www.drizzetgok.com/',
 };
 

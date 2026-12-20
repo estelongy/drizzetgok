@@ -623,6 +623,369 @@ export const DOGAL_ESTETIK_DEEPDIVE: DeepDiveSection[] = [
       </>
     ),
   },
+  {
+    slug: 'dogal-estetikte-kisinin-normali',
+    title: 'Kişinin "Normali" Nedir?',
+    matchHeading: '3. Kişinin "normali" nedir?',
+    ready: true,
+    metaTitle: 'Kişinin "Normali" Nedir? Doğal Estetikte Bireysel Referans | Dr. İzzet Gök',
+    excerpt:
+      'Herkese uyan tek bir "normal" ya da "ideal yüz" var mı? Doğal estetikte kişinin kendi anatomisi, zaman çizgisi ve işlevine göre bireysel referansın nasıl belirlendiğine bilimsel bir bakış.',
+    body: (
+      <>
+        <p className="text-lg text-slate-600 mb-6">
+          Bir yüze bakıp "bu normal", bir başkasına "bunda bir şey var" derken aslında neye göre karar
+          veriyoruz? Çoğu zaman aklımızdaki belirsiz bir "normal"e göre. Ama "normal", estetikte en kaygan
+          kelimelerden biridir; ve bu kayganlık, kötü sonuçların en sessiz sebebidir. Bu bölümde, herkese
+          uyduğu sanılan o "normal"in aslında kişiye özel olduğunu birlikte göreceğiz.
+        </p>
+
+        {/* Açılış şeması: normal 4 ayrı anlam */}
+        <div className="my-8 rounded-2xl border border-slate-200 bg-slate-50 p-6">
+          <p className="text-center text-sm font-semibold uppercase tracking-wide text-slate-500 mb-5">
+            "Normal" tek bir şey değildir
+          </p>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+            {[
+              { t: 'İstatistiksel', d: 'toplumun ortalaması' },
+              { t: 'Anatomik / klinik', d: 'sağlıklı, işlevsel yapı' },
+              { t: 'Bireysel', d: 'kişinin kendi hâli' },
+              { t: 'Estetik tercih', d: 'beğeni / çağ' },
+            ].map((x) => (
+              <div key={x.t} className="rounded-xl bg-white border border-slate-200 p-3">
+                <p className="font-semibold text-slate-800 text-sm">{x.t}</p>
+                <p className="text-slate-500 text-sm mt-1">{x.d}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-center text-slate-600 text-sm mt-5 max-w-lg mx-auto">
+            Bu dördü sürekli birbirine karışır, ama aynı şey değildir. Bir yüzü "normal" bulurken
+            <strong> hangisini kastettiğimiz</strong>, ona ne yapacağımızı belirler.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-8 mb-3">1. "Normal" dediğimizde neyi kastediyoruz?</h3>
+        <p>
+          "Normal" kelimesi masum görünür ama dört ayrı anlama gelir, ve bunları karıştırmak doğal
+          estetikteki en sessiz hatadır. Bir dudağa ya da bir yüze "normal değil" dediğimizde, aslında
+          dört bambaşka şeyden birini kastediyor olabiliriz:
+        </p>
+        <div className="my-5 overflow-hidden rounded-xl border border-slate-200">
+          <table className="w-full text-left text-base">
+            <thead className="bg-slate-100 text-slate-700">
+              <tr>
+                <th className="px-4 py-3 font-semibold">Normal türü</th>
+                <th className="px-4 py-3 font-semibold">Ne demek</th>
+                <th className="px-4 py-3 font-semibold">Sık yapılan yanlış</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr><td className="px-4 py-3 font-medium text-slate-800">İstatistiksel</td><td className="px-4 py-3 text-slate-600">Toplumda sık görülen değer / ortalama</td><td className="px-4 py-3 text-slate-500">"En sık görülen = en güzel"</td></tr>
+              <tr><td className="px-4 py-3 font-medium text-slate-800">Anatomik / klinik</td><td className="px-4 py-3 text-slate-600">Kabul edilebilir yapısal ve işlevsel çeşitlilik</td><td className="px-4 py-3 text-slate-500">"Aralığın dışı = kusur"</td></tr>
+              <tr><td className="px-4 py-3 font-medium text-slate-800">Bireysel</td><td className="px-4 py-3 text-slate-600">Kişinin kendine özgü yapısı, kendi hattı</td><td className="px-4 py-3 text-slate-500">"Herkes aynı ölçüde olmalı"</td></tr>
+              <tr><td className="px-4 py-3 font-medium text-slate-800">Estetik tercih</td><td className="px-4 py-3 text-slate-600">Kişinin ve çevrenin beğenisi</td><td className="px-4 py-3 text-slate-500">"Tercih = tıbbi gereklilik"</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Bu dördü sürekli birbirine karışır. Bir dudağa "normal değil" dediğimizde, istatistiksel olarak
+          mı nadir, işlevsel olarak mı sorunlu, kişinin kendi yapısına mı aykırı, yoksa sadece bizim
+          beğenimize mi uymuyor? Dördü farklı şeydir, ve hangisini kastettiğimiz, o yüze ne yapacağımızı
+          belirler.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">"Nadir" sorunlu demek değil; "yaygın" sağlıklı demek değil</p>
+          <p className="text-slate-700">
+            Anatomik olarak alışılmadık bir özellik, çoğu zaman bir hastalık değil, kişiyi benzersiz kılan
+            bireysel bir çeşitliliktir. Tersine, toplumda çok sık görülen bir özellik bile işlevsel bir
+            soruna yol açabilir. Bu yüzden <strong>anatomik norm</strong> ile <strong>klinik (sağlık) norm</strong>
+            aynı şey değildir: biri yapıyı tarif eder, diğeri işlevi ve sağlığı değerlendirir.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">2. Herkesin yüzü aynı oranlara uymak zorunda mı?</h3>
+        <p>
+          Estetikte sık duyarsınız: "ideal oran", "altın oran", "doğru dudak oranı." Bu fikir cazip, çünkü
+          ölçülebilir, net ve matematiksel görünür. Ama gerçek yüzlere uygulandığında tablo dağılır. Bir
+          oranı anlamak için üç ayrı soruyu karıştırmamak gerekir:
+        </p>
+        <ul className="my-4 space-y-2 list-none pl-0">
+          {[
+            ['Tanımlanabilir ≠ evrensel', 'Bir oranın matematiksel olarak tanımlanabilmesi, biyolojik olarak evrensel olduğunu göstermez.'],
+            ['Ortalama ≠ uygulanabilir', 'Bir oranın bir toplumda ortalama çıkması, başka toplumlara uygulanabileceği anlamına gelmez.'],
+            ['Beğenilen ≠ klinik hedef', 'Bir oranın estetik tercihle ilişkili bulunması, onun bir klinik hedef olması gerektiğini göstermez.'],
+          ].map(([a, b]) => (
+            <li key={a} className="flex gap-3 items-start rounded-xl bg-slate-50 border border-slate-100 p-3">
+              <span className="text-emerald-500 font-bold flex-shrink-0">•</span>
+              <span><strong className="text-slate-800">{a}:</strong> <span className="text-slate-600">{b}</span></span>
+            </li>
+          ))}
+        </ul>
+        <p>
+          "Neoklasik kanonlar" denen klasik yüz oranları (yüzün üç eşit parçaya bölünmesi gibi) yüzyıllardır
+          tekrarlanır. Ama ölçülünce gerçek yüzlerde pek karşılığı yoktur. Türkiye'de yapılan bir çalışmada
+          (200 sağlıklı yetişkin), bu kanonların <strong>çok az kişiye</strong> uyduğu bulundu; erkeklerde en
+          uyumlu oran bile ancak dörtte bire yakın kişide görüldü, ve kadınlarla erkekler arasında belirgin
+          fark vardı. Yani "herkesin yüzü şu orana uyar" demek, ölçümle desteklenmiyor.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">Dikkat: "hiç uymuyor" değil, "çok az uyuyor"</p>
+          <p className="text-slate-700">
+            Bu kanonlar bazı kişilerde görülür; mesele onların <em>var olmaması</em> değil, <em>herkese uyan
+            bir kural</em> olmamasıdır. Üstelik oranlar cinsiyete ve topluma göre değişir; tek bir "insan yüzü
+            şablonu" yoktur.
+          </p>
+        </div>
+        <p>
+          En iyi örnek dudaktır. "İdeal üst-alt dudak oranı" üzerine birçok çalışma var, ama birbirlerini
+          tutmuyorlar:
+        </p>
+        <div className="my-5 overflow-hidden rounded-xl border border-slate-200">
+          <table className="w-full text-left text-base">
+            <thead className="bg-slate-100 text-slate-700">
+              <tr>
+                <th className="px-4 py-3 font-semibold">Çalışma</th>
+                <th className="px-4 py-3 font-semibold">"En çekici" bulunan oran</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr><td className="px-4 py-3 text-slate-600">Kar ve ark. 2018 (derleme)</td><td className="px-4 py-3 text-slate-600">~1:1.6 (genç beyazlarda)</td></tr>
+              <tr><td className="px-4 py-3 text-slate-600">Popenko 2017</td><td className="px-4 py-3 text-slate-600">1:2</td></tr>
+              <tr><td className="px-4 py-3 text-slate-600">35 ülkelik anket</td><td className="px-4 py-3 text-slate-600">1:1</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Üstelik tercih yaşa, ülkeye ve cinsiyete göre değişiyor. Ve dikkat çekici bir bulgu: bir göz-takip
+          çalışmasında katılımcıların en yüksek puanı verdiği hacim, <strong>değiştirilmemiş, kişinin kendi
+          orijinal dudak hacmiydi</strong>, abartılmış değil.
+        </p>
+        <div className="my-5 rounded-2xl border border-emerald-100 bg-emerald-50/60 p-5">
+          <p className="text-slate-700">
+            Buradan çıkan sonuç "bilim ideal oranın olmadığını kanıtladı" değil; bu fazla iddialı olur. Doğru
+            ifade şu: <strong>araştırmalar, belirli örneklemlerde bazı oranların daha beğenildiğini gösteriyor;
+            ama bütün toplumlara ve her bireyin yüzüne uygulanabilecek evrensel bir klinik standart yok.</strong>
+            Bir orana göre herkese aynı dudağı yapmak, doğal estetiğin tam tersidir.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">3. Asimetri bir kusur mudur?</h3>
+        <p>
+          İnsan yüzü hiçbir zaman kusursuz simetrik değildir. Sağ yarınız sol yarınıza birebir eşit değil;
+          gözleriniz, kaşlarınız, dudağınızın iki kenarı arasında hep küçük farklar vardır. Ve bu, bir kusur
+          değil, olağan biyolojik çeşitliliğin bir parçasıdır.
+        </p>
+        <p>
+          Yüz asimetrisini inceleyen çalışmalar şunu gösteriyor: hafif asimetriler, tipik (sağlıklı) büyüme
+          sürecinde yaygındır. Hatta bir yüzün "anormal" bir gelişim gösterip göstermediğini değerlendirirken
+          ölçüt, kusursuz simetri değil, toplumdaki normal çeşitliliktir. Yani referans "mükemmel simetri"
+          değil, "olağan asimetri aralığı"dır.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">Önemli bir ayrım</p>
+          <p className="text-slate-700">
+            "Asimetri normaldir" demek, "asimetri güzelleştirir" demek değildir; bunlar farklı iddialardır.
+            Doğru olan şudur: hafif asimetriler yüzün doğal yapısının bir parçasıdır, ve varlıkları tek başına
+            estetik bir kusur ya da düzeltme gerekliliği anlamına gelmez. Bir asimetrinin değerlendirilmesi
+            gerekip gerekmediği, onun <strong>kaynağına ve derecesine</strong> bağlıdır, varlığına değil.
+          </p>
+        </div>
+        <p>
+          Bunun klinik karşılığı nettir. Bir yüzdeki asimetriyi değerlendirirken amaç, iki yarıyı milimetrik
+          olarak birbirinin aynısı yapmak değildir; çünkü bu hem gereksizdir hem de yapay bir sonuç doğurur.
+          Önce sorulması gereken şudur: bu asimetri kişinin kendi doğal yapısının bir parçası mı, yoksa
+          sonradan oluşmuş (travma, yaşlanma, işlevsel bir sorun) bir değişiklik mi? İkisi bambaşka klinik
+          durumlardır, ve bambaşka yaklaşımlar gerektirir.
+        </p>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">4. Yüzümüz zaman içinde değişir</h3>
+        <p>
+          Bir yüzü değerlendirirken en kolay unutulan şey şudur: yüz sabit bir geometrik şekil değildir.
+          Büyüme, yaşlanma, kilo değişimi, hormonlar, diş ve çene yapısı, deri ve yağ dokusu; hepsi yıllar
+          içinde yüzün görünümünü değiştirir. Bu yüzden kişinin "normali"ni yalnızca bugünkü fotoğrafına
+          bakarak belirlemek eksik kalır.
+        </p>
+        <p>
+          Yaşlanmayı inceleyen çalışmalar, bunun tek bir olay değil, yüzün farklı katmanlarında (kemik, bağ
+          dokusu, kas, yağ, cilt) ayrı ayrı ilerleyen bir süreç olduğunu gösteriyor. Daha da önemlisi: bu
+          değişimin başlangıcı ve hızı yapıya, kişiye ve topluma göre değişir. Yani iki kişi aynı yaşta
+          olabilir ama yüzleri farklı hızda, farklı yerlerden değişmiş olabilir.
+        </p>
+        <div className="my-5 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+          <p className="font-semibold text-slate-800 mb-3 text-center">Bir yüzü doğru okumak için üç zamanı ayırmak gerekir</p>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+            <div className="rounded-xl bg-white border border-slate-200 p-3"><p className="font-semibold text-slate-800 text-sm">Başlangıç referansı</p><p className="text-slate-500 text-sm mt-1">kişinin geçmişteki yapısı</p></div>
+            <div className="rounded-xl bg-white border border-slate-200 p-3"><p className="font-semibold text-slate-800 text-sm">Mevcut durum</p><p className="text-slate-500 text-sm mt-1">bugünkü görünüm</p></div>
+            <div className="rounded-xl bg-white border border-slate-200 p-3"><p className="font-semibold text-slate-800 text-sm">Hedef</p><p className="text-slate-500 text-sm mt-1">sağlık, işlev, yaş ve makul beklentiyle belirlenen denge</p></div>
+          </div>
+        </div>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">Başlangıç referansı, geri dönülecek bir "gençlik fotoğrafı" değildir</p>
+          <p className="text-slate-700">
+            Bir kişinin 25 yaşındaki yüzünü 45 yaşında birebir geri getirmeye çalışmak, çoğu zaman doğal
+            estetik yaklaşımıyla çelişir; sonuç yapay görünür. Geçmiş fotoğraf bir <em>hedef</em> değil, bir
+            <em> anlama aracıdır</em>: kişinin yüzünün nereden nereye değiştiğini, neyin kendi doğal yapısı
+            neyin sonradan gelen değişim olduğunu ayırt etmeye yarar.
+          </p>
+        </div>
+        <p>
+          Bunun pratik karşılığı şudur. Doğuştan ince dudaklı biri için ince dudak, düzeltilecek bir eksiklik
+          değil, kendi anatomik özelliğidir. Ama yıllar içinde dudak hacmi ve desteği azalmış biri için bugünkü
+          görünüm, kendi geçmişinden farklılaşmıştır; burada "geri kazanım" anlamlı olabilir. İkisi aynı dudak
+          gibi görünse de, klinik olarak bambaşka durumlardır. İşte bu yüzden kişinin kendi zaman çizgisini
+          bilmek, ona ne yapılacağını belirler.
+        </p>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">5. Anatomik, işlevsel ve estetik normal aynı şey değildir</h3>
+        <p>
+          Bir yüzü değerlendirirken sık yapılan bir hata, her şeyi "görünüş" üzerinden okumaktır. Oysa yüzün
+          parçaları aynı zamanda iş yapar. Bir dudak sadece bir şekil değildir; konuşur, kapanır, gülümser,
+          mimik üretir. Bir burun sadece bir oran değildir; nefes alır. Bir çene sadece bir profil değildir;
+          çiğner ve kapanışı sağlar.
+        </p>
+        <div className="my-5 overflow-hidden rounded-xl border border-slate-200">
+          <table className="w-full text-left text-base">
+            <thead className="bg-slate-100 text-slate-700">
+              <tr>
+                <th className="px-4 py-3 font-semibold">Anatomik normal</th>
+                <th className="px-4 py-3 font-semibold">İşlevsel normal</th>
+                <th className="px-4 py-3 font-semibold">Estetik tercih</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="divide-x divide-slate-100">
+                <td className="px-4 py-3 text-slate-600">Yapı kabul edilebilir çeşitlilikte mi?</td>
+                <td className="px-4 py-3 text-slate-600">Parça görevini yapıyor mu?</td>
+                <td className="px-4 py-3 text-slate-600">Kişi / çevre neyi beğeniyor?</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">Estetik tercih, işlevi bozmamalı</p>
+          <p className="text-slate-700">
+            Estetik açıdan tercih edilen bir değişiklik, işlevsel açıdan uygun olmayabilir. Örneğin dudağa çok
+            fazla hacim eklemek, bazı durumlarda hareketini ve ifadesini etkileyebilir; bu konudaki kanıtlar
+            henüz sınırlı olsa da, klinik mantık şudur: bir bölge güzelleşirken işlevini yitirmemeli. Bu yüzden
+            iyi bir değerlendirme, "nasıl görünür" ile "nasıl çalışır" sorularını ayrı ayrı sorar.
+          </p>
+        </div>
+        <p>
+          Dudak bunun en iyi örneğidir. Dudağa yaklaşırken yalnızca hacim ve orana değil; hareketine, çevre
+          kaslarla ilişkisine, gülümseme ve konuşmadaki rolüne de bakmak gerekir. Çünkü "güzel duran" bir
+          dudak, eğer hareket ederken doğallığını yitiriyorsa, estetik olarak da başarısız sayılır. İşlev ve
+          estetik, birbirinin rakibi değil, aynı sonucun iki yüzüdür.
+        </p>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">6. Üç dudak, üç farklı klinik yaklaşım</h3>
+        <p>
+          Şimdiye kadar konuştuğumuz her şey, muayene odasında somut bir karara dönüşür. Aynı "dudak dolgusu
+          istiyorum" cümlesiyle gelen üç kişi, üç bambaşka klinik durumu temsil edebilir. Aşağıdaki örnekler
+          gerçek hastalar değil; ilkeleri göstermek için kurgulanmış temsili senaryolardır.
+        </p>
+        <div className="my-5 space-y-3">
+          <div className="rounded-2xl border border-slate-200 bg-white p-5">
+            <p className="font-serif font-bold text-slate-900">Vaka 1: Asimetrik dudak</p>
+            <p className="text-slate-600 mt-1"><strong>Durum:</strong> Dudağın bir yarısı diğerinden hafif farklı. Kişi simetrik bir görünüm istiyor.</p>
+            <p className="text-slate-600 mt-1"><strong>Sorulması gereken:</strong> Bu, doğuştan gelen anatomik asimetri mi, yoksa sonradan (travma, yaşlanma) oluşmuş bir değişiklik mi?</p>
+            <p className="text-slate-700 mt-2"><strong>Ana mesaj:</strong> Her asimetri düzeltme gerektirmez. Doğal asimetriyi milimetrik eşitlemeye çalışmak, çoğu zaman daha yapay bir sonuç verir.</p>
+          </div>
+          <div className="rounded-2xl border border-slate-200 bg-white p-5">
+            <p className="font-serif font-bold text-slate-900">Vaka 2: Silik dudak</p>
+            <p className="text-slate-600 mt-1"><strong>Durum:</strong> Dudak hacmi fazla değil ama anatomik olarak dengeli bir kişi, daha belirgin bir dudak istiyor.</p>
+            <p className="text-slate-600 mt-1"><strong>Sorulması gereken:</strong> Kişinin kendi hatlarını bozmadan hangi tanımlama yapılabilir?</p>
+            <p className="text-slate-700 mt-2"><strong>Ana mesaj:</strong> Doğal estetik, herkesi dolgun dudaklı yapmak değildir. Bazen hacim eklemek değil, var olan hattı ortaya çıkaran küçük bir tanımlama yeterlidir. Hedef "daha büyük" değil, "daha kendisi" bir dudaktır.</p>
+          </div>
+          <div className="rounded-2xl border border-slate-200 bg-white p-5">
+            <p className="font-serif font-bold text-slate-900">Vaka 3: Daha fazlasını isteyen kişi</p>
+            <p className="text-slate-600 mt-1"><strong>Durum:</strong> Mevcut dudak hacmi ve projeksiyonu yüzüyle zaten uyumlu olan kişi, daha fazla dolgunluk istiyor.</p>
+            <p className="text-slate-600 mt-1"><strong>Sorulması gereken:</strong> İstenen değişiklik, anatomik sınırlarla ve gerçekçi beklentiyle uyumlu mu?</p>
+            <p className="text-slate-700 mt-2"><strong>Ana mesaj:</strong> Daha fazla hacim her zaman daha iyi sonuç demek değildir. Bazen en doğru estetik karar, işlem yapmamaktır.</p>
+          </div>
+        </div>
+        <div className="my-5 rounded-2xl border border-emerald-100 bg-emerald-50/60 p-5">
+          <p className="text-slate-700">
+            Üç kişi, aynı cümleyle geldi; ama üç farklı karar çıktı. İşte "kişinin normali" tam da budur: bir
+            kalıp değil, o kişinin kendi anatomisi, kendi dengesi ve kendi hikâyesi içinde doğru olanı bulmak.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">7. Bazen en doğru işlem, hiçbir işlem yapmamaktır</h3>
+        <p>
+          Bir hekimin görevi, istenen her işlemi yapmak değildir; o işlemin o kişi için uygun olup olmadığını
+          değerlendirmektir. "Hayır" diyebilmek, hekimliğin zayıflığı değil, tam da özüdür. Ve bu "hayır"ın her
+          zaman tek bir sebebi yoktur. Bir isteğin uygun olmaması, birbirinden farklı dört nedene dayanabilir:
+        </p>
+        <div className="my-5 overflow-hidden rounded-xl border border-slate-200">
+          <table className="w-full text-left text-base">
+            <thead className="bg-slate-100 text-slate-700">
+              <tr>
+                <th className="px-4 py-3 font-semibold">Gerekçe</th>
+                <th className="px-4 py-3 font-semibold">Ne demek</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              <tr><td className="px-4 py-3 font-medium text-slate-800">Anatomik uygunsuzluk</td><td className="px-4 py-3 text-slate-600">Yüzün yapısı istenen değişime elvermiyor</td></tr>
+              <tr><td className="px-4 py-3 font-medium text-slate-800">İşlev / güvenlik riski</td><td className="px-4 py-3 text-slate-600">Değişiklik bir işlevi bozabilir ya da risk taşıyor</td></tr>
+              <tr><td className="px-4 py-3 font-medium text-slate-800">Gerçekçi olmayan beklenti</td><td className="px-4 py-3 text-slate-600">Beklenen sonuç, yapılabilir değişiklikle örtüşmüyor</td></tr>
+              <tr><td className="px-4 py-3 font-medium text-slate-800">Psikolojik değerlendirme ihtiyacı</td><td className="px-4 py-3 text-slate-600">İstek, görünüşle ilgili daha derin bir sorunla ilişkili olabilir</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">"Ne istiyor?" kadar "ne bekliyor?" da önemlidir</p>
+          <p className="text-slate-700">
+            Dudak dolgusu isteyen iki kişi aynı şeyi istiyor görünse de bambaşka beklentiler taşıyabilir: biri
+            belirgin bir kontur, biri orantısızlığı gidermek, biri başka birinin dudağına benzemek, biri de
+            işlemden sonra tüm hayatının değişmesini bekliyor olabilir. Son ikisi, işlemin karşılayamayacağı
+            beklentilerdir. Bu beklentileri ölçmeye çalışan araçlar bile geliştirilmiştir; çünkü sonuçtan
+            memnuniyet, çoğu zaman yapılan işlemden değil, beklentiyle gerçeğin örtüşmesinden doğar.
+          </p>
+        </div>
+        <div className="my-5 rounded-2xl border-l-4 border-rose-400 bg-rose-50/50 p-5">
+          <p className="font-semibold text-rose-900 mb-1">Önemli bir sınır</p>
+          <p className="text-slate-700">
+            Hekim, bir kişinin daha dolgun dudak istemesinden ya da kendisinden farklı bir beğeni
+            bildirmesinden yola çıkarak ona bir ruhsal tanı koyamaz. Ama görünüşe dair takıntılı, yoğun ve
+            günlük hayatı etkileyen bir kaygı söz konusuysa, bazı durumlarda işlemi ertelemek ve bir ruh sağlığı
+            uzmanına yönlendirmek en doğru karardır. Çünkü bu durumlarda estetik bir müdahale, çoğu zaman sorunu
+            çözmez, derinleştirir. (Bu konuyu, zihin ve beklenti üzerine olan bölümde ayrıntısıyla ele alacağız.)
+          </p>
+        </div>
+        <div className="my-6 rounded-2xl bg-slate-900 text-white p-6">
+          <p className="text-lg leading-relaxed">
+            Bir yüzü değerlendirmek için onu başka yüzlerle karşılaştırmak yeterli değildir. Çünkü her yüz;
+            kendine özgü anatomik özelliklerin, biyolojik gelişimin ve zaman içinde yaşanan değişimlerin
+            birleşimidir. Bilim bize yüzlerin nasıl ölçülebileceğini ve birbirinden nasıl farklılaştığını
+            gösterir; ama her insan için tek bir estetik hedef belirlemez. Bu yüzden doğal estetikte asıl soru,
+            bir yüzün evrensel bir ideale ne kadar benzediği değil; <strong>kişinin kendi anatomisi içinde hangi
+            değişikliğin gerçekten gerekli, uygun ve dengeli olduğudur.</strong>
+          </p>
+          <p className="text-lg leading-relaxed mt-4 text-emerald-200">
+            Doğal estetik, herkese aynı güzelliği vermeye çalışmak değildir. Her insanın kendine özgü
+            güzelliğini tanımak, onu anlamak ve gerektiğinde korumaktır.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">Kaynaklar</h3>
+        <ul className="text-base text-slate-500 space-y-1.5 list-disc pl-5">
+          <li>Naini FB. <em>Facial Aesthetics: Concepts and Clinical Diagnosis.</em> Wiley-Blackwell.</li>
+          <li>Karaca Saygılı O, Çınar S, Gulcen B ve ark. The validity of eight neoclassical facial canons in the Turkish adults. <em>Folia Morphologica.</em> 2016;75(4):512-517.</li>
+          <li>Borman H, Özgür F, Gürsu G. Evaluation of soft-tissue morphology of the face in 1,050 young adults. <em>Annals of Plastic Surgery.</em> 1999;42(3):280-288.</li>
+          <li>Özdemir ST, Sığırlı D, Ercan İ ve ark. Photographic facial soft tissue analysis of healthy Turkish young adults: anthropometric measurements. <em>Aesthetic Plastic Surgery.</em> 2009;33(2):175-184.</li>
+          <li>Claes P, Walters M, Vandermeulen D, Clement JG. Spatially-dense 3D facial asymmetry assessment in both typical and disordered growth. <em>Journal of Anatomy.</em> 2011;219(4):444-455.</li>
+          <li>Wang TT, Wessels L, Hussain G, Merten S. Discriminative thresholds in facial asymmetry: a review of the literature. <em>Aesthetic Surgery Journal.</em> 2017;37(4):375-385.</li>
+          <li>Cotofana S, Fratila AAM, Schenck TL ve ark. The anatomy of the aging face: a review. <em>Facial Plastic Surgery.</em> 2016;32(3):253-260.</li>
+          <li>Imaizumi K ve ark. Three-dimensional analyses of aging-induced alterations in facial shape: a longitudinal study of 171 Japanese males. <em>International Journal of Legal Medicine.</em> 2015;129(5). (yalnızca erkek/Japon örneklem)</li>
+          <li>Kar M, Bayar Muluk N, Bafaqeeh SA, Cingi C. Is it possible to define the ideal lips? <em>Acta Otorhinolaryngologica Italica.</em> 2018;38(1):67-72.</li>
+          <li>Popenko NA, Tripathi PB, Devcic Z ve ark. A quantitative approach to determining the ideal female lip aesthetic and its effect on facial attractiveness. <em>JAMA Facial Plastic Surgery.</em> 2017;19(4):261-267.</li>
+          <li>Frank K, Moellhoff N, Swift A, Green JB. In search of the most attractive lip proportions and lip volume: an eye tracking- and survey-based investigation. <em>Plastic and Reconstructive Surgery.</em> 2022;150(2):301-308.</li>
+          <li>Mandavia R, D'Souza H, Rupasinghe T ve ark. An evidence-based pathway for body dysmorphic disorder in facial aesthetics. <em>Facial Plastic Surgery.</em> 2024;40(5):581-590.</li>
+          <li>Pikoos TD, Rossell SL, Tzimas N, Buzwell S. Assessing unrealistic expectations in clients undertaking minor cosmetic procedures: the development of the Aesthetic Procedure Expectations Scale (ASPECT). <em>Facial Plastic Surgery &amp; Aesthetic Medicine.</em> 2021;23(4):263-269.</li>
+        </ul>
+      </>
+    ),
+  },
 ];
 
 // Slug'a göre uydu bul

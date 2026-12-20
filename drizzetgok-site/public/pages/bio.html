@@ -4,6 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dr. İzzet Gök | Resmi Bağlantılar</title>
+  <!-- ARAMA DIŞI: bu sayfa Instagram/sosyal bio linki için var, Google'dan gelinmesi
+       için değil. Dizine girdiğinde ANA SAYFAYLA YARIŞIYORDU: "dr. izzet gök"
+       aramasında ana sayfa 2. sırada, bu sayfa 7. sırada çıkıyor, ikisi birden
+       görününce tıklama dağılıyordu (ölçüldü 4 Aralık 2026: 110 gösterim, 0 tık).
+       follow açık: içindeki randevu/WhatsApp/sosyal linklerin ağırlığı akmaya devam etsin. -->
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://www.drizzetgok.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -281,7 +288,7 @@
         <span>Hemen Ara</span>
       </a>
       
-      <a href="https://maps.google.com/?q=Beylikdüzü,İstanbul" target="_blank" rel="noopener" class="link-btn btn-map">
+      <a href="https://maps.app.goo.gl/RfHDaLXdCgXaqbvo8" target="_blank" rel="noopener" class="link-btn btn-map">
         <div class="icon">
           <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
@@ -335,7 +342,7 @@
           <circle cx="12" cy="12" r="10"/>
           <polyline points="12 6 12 12 16 14"/>
         </svg>
-        <span>Pazartesi-Cumartesi: 10:00 - 18:00</span>
+        <span>Pazartesi-Cumartesi: 08:30 - 20:00</span>
       </div>
     </div>
     
@@ -345,5 +352,27 @@
       <p>Tüm hakları saklıdır.</p>
     </div>
   </div>
+  <!-- ÖLÇÜM. Bu sayfa Instagram bio kartı; buradan gelen WhatsApp/telefon
+       tıklaması daha önce HİÇBİR YERDE sayılmıyordu, yani sosyalin getirdiği
+       iş ölçülemiyordu. Arama kampanyası 464-586-1144, P.Max 337-546-4642
+       hesabında: iki etiket de yapılandırılır, tık hangi hesaptan geldiyse
+       dönüşüm orada sayılsın. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8B3JE77Y8P"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-8B3JE77Y8P');
+    gtag('config', 'AW-18433594915');
+    gtag('config', 'AW-17990373188');
+    document.addEventListener('click', function(e){
+      var a = e.target.closest && e.target.closest('a[href*="wa.me/"], a[href^="tel:"]');
+      if (a && typeof gtag === 'function') {
+        gtag('event', 'conversion', { send_to: 'AW-18433594915/AOtYCJGmzvAcEKOs6dVE' });
+        gtag('event', 'conversion', { send_to: 'AW-17990373188/7VMKCPeN0oYcEMSevYJD' });
+      }
+    }, true);
+  </script>
+
 </body>
 </html>

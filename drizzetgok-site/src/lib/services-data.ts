@@ -116,7 +116,7 @@ export const SERVICES: ServiceData[] = [
   },
   {
     slug: 'full-face-estetik',
-    title: 'Full Face Estetik',
+    title: 'Full Face',
     shortTitle: 'Full Face',
     synonyms: ['tam yüz estetik', 'kapsamlı yüz estetiği', 'full face protocol'],
     iconName: 'Star',
@@ -161,7 +161,7 @@ export const SERVICES: ServiceData[] = [
   },
   {
     slug: 'prp',
-    title: 'PRP Tedavisi',
+    title: 'PRP',
     shortTitle: 'PRP',
     synonyms: ['platelet rich plasma', 'trombositten zengin plazma', 'kök hücre'],
     iconName: 'Zap',

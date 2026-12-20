@@ -20,27 +20,126 @@ const LOCAL_LANDING: Record<string, { to: string; title: string }> = {
   'sivi-yuz-germe': { to: '/beylikduzu-sivi-yuz-germe', title: 'Beylikdüzü Sıvı Yüz Germe — konum, süreç ve randevu' },
 };
 
+// ARAMA VERİSİNDEN GELEN ÖZEL BAŞLIKLAR.
+//
+// Bazı sayfalar Google'da BEKLENMEDİK bir aramayla çıkıyor ve başlık o aramaya
+// cevap vermediği için tıklanmıyor. Genel kalıp bunu göremez — ancak ölçüm
+// gösterir. Burası o ölçümün sayfaya döndüğü yer; her satırın yanında hangi
+// aramadan geldiği yazılı, böylece ileride "bu niye böyle" sorusu cevapsız kalmaz.
+const ARAMA_OZEL: Record<string, { title: string; description: string; keywords?: string[] }> = {
+  // "beylikdüzü dolgu" — 91 gösterim, SIFIR tık, sıra 10-12 (90 gün, 12 Ara 2026).
+  // Başlık yalnız "Dolgu" diyordu: arayan hangi dolgu olduğunu anlamıyor, tıklamıyor.
+  // Yüz/dudak ayrımı ve kalıcılık sorusu başlığa taşındı.
+  dolgu: {
+    title: 'Yüz Dolgusu Beylikdüzü: Hangi Bölge, Kaç Ay Kalır | Dr. İzzet Gök',
+    description: 'Elmacık, çene, dudak ve nazolabial dolgu. Hyalüronik asit, geri dönüşümlü, 9-18 ay kalıcı. Beylikdüzü Kavaklı’da Dr. İzzet Gök ile.',
+    keywords: ['yüz dolgusu beylikdüzü', 'beylikdüzü dolgu', 'elmacık dolgusu', 'çene dolgusu',
+               'nazolabial dolgu', 'hyalüronik asit dolgu', 'dr izzet gök'],
+  },
+
+  // "beylikdüzü botoks" — 287 gösterim, 1 tık, sıra 10 (90 gün, 12 Ara 2026).
+  // En çok görünüp en az tıklanan hizmet sayfası. Yerel landing ayrı duruyor
+  // (LOCAL_LANDING), bu sayfa bilgi niyetine cevap verir: "donuk yapar mı",
+  // "kaç ay gider" — ölçümde bu iki soru arama kuyruğunda tekrarlıyor.
+  botoks: {
+    title: 'Botoks: Kaç Ay Gider, Donuk Yapar mı? | Dr. İzzet Gök',
+    description: 'Alın, kaş arası ve kaz ayağı botoksu. Kişiye özel doz, 4-6 ay etki, ifadeyi dondurmadan. 18 yıllık hekim deneyimiyle Beylikdüzü’nde.',
+    keywords: ['botoks nedir', 'botoks kaç ay gider', 'botoks donuk yapar mı', 'alın botoksu',
+               'kaz ayağı botoksu', 'masseter botoks', 'dr izzet gök'],
+  },
+
+  // "beylikdüzü saç mezoterapi" — 279 gösterim, SIFIR tık, sıra 12 (28 gün, 4 Ara 2026).
+  // Sitenin en çok görünen ikinci araması. Sayfa saç mezoterapisini İÇERİYOR
+  // (features listesinde) ama başlık/açıklama hiç saçtan söz etmiyordu: insan
+  // "saç" arayıp başlıkta "Mezoterapi" görünce kendi derdiyle ilgisiz sanıyor.
+  mezoterapi: {
+    title: 'Saç ve Cilt Mezoterapisi Beylikdüzü | Dr. İzzet Gök',
+    description: 'Saç dökülmesi, cilt yorgunluğu ve ince çizgiler için mezoterapi. Kişiye özel kokteyl, 4-6 seans. Beylikdüzü Kavaklı’da Dr. İzzet Gök ile.',
+    keywords: ['saç mezoterapisi', 'beylikdüzü saç mezoterapi', 'saç dökülmesi tedavisi beylikdüzü',
+               'cilt mezoterapisi', 'mezoterapi beylikdüzü', 'dr izzet gök'],
+  },
+};
+
+/**
+ * Meta açıklaması — 155 karakteri aşarsa kuyruk düşer.
+ *
+ * NEDEN (ölçüldü 4 Aralık 2026): kalıp `shortDescription + sabit kuyruk`
+ * şeklindeydi. shortDescription ortalama 105, kuyruk 64 karakter; dokuz
+ * hizmet sayfasının DOKUZU da 155 sınırını aşıyordu — yani sorun tek bir
+ * sayfada değil, kalıbın kendisindeydi.
+ *
+ * shortDescription'ları kısaltmak yanlış olurdu: onlar sayfada GÖRÜNEN metin,
+ * kırpmak içeriği bozar. Düşmesi gereken, yalnız arama sonucunda yer kaplayan
+ * kuyruk. Sığıyorsa eklenir, sığmıyorsa eklenmez — bölge bilgisi zaten
+ * JSON-LD'deki areaServed alanında yazılı.
+ */
+const META_SINIRI = 155;
+
+function metaAciklama(govde: string, kuyruk: string): string {
+  const tam = `${govde}${kuyruk}`;
+  if (tam.length <= META_SINIRI) return tam;
+  if (govde.length <= META_SINIRI) return govde;
+  // Gövde tek başına bile uzunsa kelime sınırında kes — yarım kelime bırakma.
+  const kirp = govde.slice(0, META_SINIRI - 1);
+  const son = kirp.lastIndexOf(' ');
+  return `${son > META_SINIRI * 0.6 ? kirp.slice(0, son) : kirp}…`;
+}
+
 const Service = () => {
   const { slug } = useParams<{ slug: string }>();
   const service = slug ? getServiceBySlug(slug) : undefined;
 
+  // NİYET AYRIMI — kanibalizasyon düzeltmesi (ölçüldü 4 Aralık 2026).
+  //
+  // Eskiden hizmet sayfası başlığına da "Beylikdüzü" konuyordu. Niyet doğruydu
+  // (yerel arama yüksek), ama aynı kelimeyi hedefleyen KONUM sayfaları da vardı
+  // ve ikisi çarpıştı: Google "beylikdüzü botoks" için iki sayfa birden
+  // gösterdi, hiçbiri yeterince güçlenemedi — /hizmetlerimiz/botoks sıra 10.9,
+  // /beylikduzu-botoks sıra 8.9, ikisi toplam 129 gösterim ve SIFIR tık.
+  // Aynı desen dudak dolgusunda ve (landing'i olmadan) mezoterapide.
+  //
+  // Ayrım artık SORUYA göre: hizmet sayfası "bu işlem nedir, bana uygun mu"
+  // sorusuna, konum sayfası "Beylikdüzü'nde nereye gideyim" sorusuna cevap
+  // verir. Konum kelimesi yalnızca konum sayfasında kalır.
+  //
+  // Landing'i OLMAYAN hizmetlerde yarış yok, orada yerel kelime hizmet
+  // sayfasının hakkıdır — tek aday odur.
+  const yerelLanding = Boolean(service && LOCAL_LANDING[service.slug]);
+  const ozel = service ? ARAMA_OZEL[service.slug] : undefined;
+
   useSeo({
-    // Yerel niyet: "[Hizmet] Beylikdüzü" kelime sırası öne çekildi (Search Console verisi:
-    // "beylikdüzü dudak dolgusu/botoks" yüksek gösterim alıyor). İlk sinonim korunur.
     title: service
-      ? `${service.title} Beylikdüzü ${service.synonyms.length ? '(' + service.synonyms[0] + ')' : ''} | Dr. İzzet Gök`
+      ? ozel
+        ? ozel.title
+      : yerelLanding
+        // Yarış var: konum kelimesi konum sayfasına bırakılır, burada işlemin
+        // kendisi öne çıkar. "nedir" bilgi niyetini açıkça işaretler.
+        ? `${service.title}: Nedir, Kime Uygun${service.synonyms.length ? ' (' + service.synonyms[0] + ')' : ''} | Dr. İzzet Gök`
+        : `${service.title} Beylikdüzü ${service.synonyms.length ? '(' + service.synonyms[0] + ')' : ''} | Dr. İzzet Gök`
       : 'Hizmet bulunamadı',
     description: service
-      ? `${service.shortDescription} Beylikdüzü, Bahçeşehir ve Avcılar bölgesinde Dr. İzzet Gök ile.`
+      ? ozel
+        ? ozel.description
+      : metaAciklama(
+          service.shortDescription,
+          yerelLanding
+            ? ' Süreç, kimlere uygun, ne kadar kalıcı — Dr. İzzet Gök anlatıyor.'
+            : ' Beylikdüzü, Bahçeşehir ve Avcılar bölgesinde Dr. İzzet Gök ile.',
+        )
       : undefined,
     canonical: service ? `https://www.drizzetgok.com/hizmetlerimiz/${service.slug}` : undefined,
     // Sayfaya özel keywords: index.html'deki genel (botoks içeren) keywords'ü ezer.
     // Google Ads reklam politikası sayfa HTML'indeki "kısıtlı ilaç terimleri"ni tarar;
     // hizmet sayfası kendi terimlerini verir (botoks hizmeti hariç, o kendi terimini korur).
     keywords: service
-      ? [service.title, ...service.synonyms, `${service.title.toLowerCase()} beylikdüzü`,
-         'medikal estetik beylikdüzü', 'medikal estetik bahçeşehir', 'dr izzet gök',
-         'estetik doktoru beylikdüzü'].join(', ')
+      ? (ozel?.keywords ? ozel.keywords
+        : yerelLanding
+          // Yarış varsa yerel kelimeler burada tekrarlanmaz — konum sayfasının işi.
+          ? [service.title, ...service.synonyms, `${service.title.toLowerCase()} nedir`,
+             `${service.title.toLowerCase()} nasıl yapılır`, 'dr izzet gök']
+          : [service.title, ...service.synonyms, `${service.title.toLowerCase()} beylikdüzü`,
+             'medikal estetik beylikdüzü', 'medikal estetik bahçeşehir', 'dr izzet gök',
+             'estetik doktoru beylikdüzü']).join(', ')
       : undefined,
   });
 

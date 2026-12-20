@@ -103,6 +103,29 @@
     .cta:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(37,211,102,0.4); }
     .cta svg { width: 22px; height: 22px; fill: #fff; }
     .cta-sub { font-size: 15px; color: var(--muted); margin-top: 12px; }
+    /* TELEFON — olculdu 20 Aralik: sayfada 3 WhatsApp bagi vardi, tel: HIC yoktu.
+       Ads'te "telefonla arama" donusumu tanimli ama 30 gunde 0 kayit: arayacak
+       kisinin tiklayacagi yer yoktu. WhatsApp birincil kalir, bu ikincil. */
+    .cta-tel {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--pink-dark);
+      background: #fff;
+      border: 2px solid var(--pink);
+      padding: 13px 26px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: transform .15s, box-shadow .15s;
+      margin-left: 10px;
+    }
+    .cta-tel:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(219,39,119,.25); }
+    .cta-tel svg { width: 20px; height: 20px; fill: var(--pink-dark); }
+    @media (max-width: 560px) {
+      .cta-tel { margin-left: 0; margin-top: 12px; }
+    }
 
     /* Hero image */
     .hero-img {
@@ -212,6 +235,10 @@
         <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.09c-.24.68-1.2 1.26-1.97 1.42-.53.11-1.22.2-3.56-.76-2.99-1.24-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.39-.44.53-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.66-.15.27.1 1.71.81 2 .96.3.15.5.22.57.34.07.13.07.73-.17 1.41z"/></svg>
         WhatsApp ile İletişim
       </a>
+      <a class="cta-tel" href="tel:+905524228485">
+        <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        0552 422 84 85
+      </a>
       <p class="cta-sub">Ücretsiz ön görüşme · Aynı gün dönüş</p>
 
       <div class="hero-img">
@@ -292,6 +319,10 @@
           <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.09c-.24.68-1.2 1.26-1.97 1.42-.53.11-1.22.2-3.56-.76-2.99-1.24-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.39-.44.53-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.66-.15.27.1 1.71.81 2 .96.3.15.5.22.57.34.07.13.07.73-.17 1.41z"/></svg>
           WhatsApp'tan Yazın
         </a>
+        <a class="cta-tel" href="tel:+905524228485">
+          <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          0552 422 84 85
+        </a>
       </div>
     </div>
   </section>
@@ -308,6 +339,10 @@
       <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.09c-.24.68-1.2 1.26-1.97 1.42-.53.11-1.22.2-3.56-.76-2.99-1.24-4.91-4.28-5.06-4.48-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.39-.44.53-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.66-.15.27.1 1.71.81 2 .96.3.15.5.22.57.34.07.13.07.73-.17 1.41z"/></svg>
       WhatsApp ile İletişim
     </a>
+    <a class="cta-tel" href="tel:+905524228485">
+      <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+      0552 422 84 85
+    </a>
   </div>
 
   <!-- Google Ads dönüşüm izleme -->
@@ -316,12 +351,26 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    // Arama kampanyasi 464-586-1144 hesabinda, P.Max 337-546-4642'de.
+    // Her tiklama kendi hesabina sayilsin diye IKI etiket de yapilandirilir;
+    // yoksa Arama kampanyasi "0 donusum" gorur ve akilli teklif ogrenemez.
     gtag('config', 'AW-18433594915');
+    gtag('config', 'AW-17990373188');
     // WhatsApp tıklamalarını dönüşüm olarak say
     document.addEventListener('click', function(e){
-      var a = e.target.closest && e.target.closest('a[href*="wa.me/"]');
+      // wa.me VE tel: ikisi de sayilir. Eklendi 20 Aralik: tel: baglantisi
+      // sayfada yoktu, Ads'teki "telefonla arama" donusumu 30 gun boyunca 0'di.
+      var a = e.target.closest && e.target.closest('a[href*="wa.me/"], a[href^="tel:"]');
       if (a && typeof gtag === 'function') {
         gtag('event', 'conversion', { send_to: 'AW-18433594915/AOtYCJGmzvAcEKOs6dVE' });
+        gtag('event', 'conversion', { send_to: 'AW-17990373188/7VMKCPeN0oYcEMSevYJD' });
+        gtag('event', a.href.indexOf('tel:') === 0 ? 'telefon_tiklama' : 'whatsapp_tiklama');
+        // P.Max hesabinda (3375464642) ayri olculen gercek musteri sinyalleri.
+        // Eklendi 20 Aralik: o hesapta 30 gun boyunca "Giden tiklama" disinda
+        // hicbir sinyal yoktu; 117 donusumun 109'u sadece bir tiklamaydi.
+        gtag('event', 'conversion', { send_to: a.href.indexOf('tel:') === 0
+          ? 'AW-18433594915/YvNvCNn21dAdEKOs6dVE'
+          : 'AW-18433594915/GSbbCNb21dAdEKOs6dVE' });
       }
     }, true);
   </script>

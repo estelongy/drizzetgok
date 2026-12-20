@@ -41,7 +41,7 @@ const REASONS = [
   },
   {
     icon: ShieldCheck,
-    title: '17 yıllık hekim deneyimi',
+    title: '18 yıllık hekim deneyimi',
     text: 'Uygulamayı doğrudan Dr. İzzet Gök yapar. Yüz anatomisine hâkim bir hekim eliyle, güvenli ve etik bir yaklaşım.',
   },
   {
@@ -71,7 +71,7 @@ const FAQ = [
   },
   {
     q: 'Beylikdüzü’nde dudak dolgusunu nerede / hangi doktora yaptırabilirim?',
-    a: 'Kliniğimiz Kavaklı Mahallesi Olimpiyat Caddesi’nde (Marmara Evleri-4 Sitesi altı) yer alır. Uygulamayı 17 yıllık deneyimiyle doğrudan Dr. İzzet Gök yapar. Randevu için WhatsApp veya telefon yeterli.',
+    a: 'Kliniğimiz Kavaklı Mahallesi Olimpiyat Caddesi’nde (Marmara Evleri-4 Sitesi altı) yer alır. Uygulamayı 18 yıllık deneyimiyle doğrudan Dr. İzzet Gök yapar. Randevu için WhatsApp veya telefon yeterli.',
   },
   {
     q: 'Randevu nasıl alınır, hemen olur mu?',
@@ -93,9 +93,9 @@ const FAQ = [
 
 const BeylikduzuDudakDolgusu = () => {
   useSeo({
-    title: 'Beylikdüzü Dudak Dolgusu — Doğal Sonuç, Randevu | Dr. İzzet Gök',
+    title: 'Beylikdüzü Dudak Dolgusu: Doğal | Dr. İzzet Gök',
     description:
-      'Beylikdüzü’nde dudak dolgusu (lip filler): şişkin değil dengeli ve doğal sonuç. 17 yıllık hekim Dr. İzzet Gök ile Kavaklı’daki klinikte. Ön görüşme için WhatsApp.',
+      'Şişkin değil dengeli. Önce ölçeriz, gerekmiyorsa “gerek yok” deriz. Kavaklı’daki klinikte ücretsiz ön görüşme.',
     canonical: CANONICAL,
     ogImage: 'https://www.drizzetgok.com/images/og-card.jpg',
   });
@@ -192,7 +192,7 @@ const BeylikduzuDudakDolgusu = () => {
           </h1>
           <p className="text-lg md:text-xl text-slate-600 leading-relaxed mb-8 max-w-2xl mx-auto">
             Şişkin değil; dengeli, oranlı ve doğal dudaklar. Kavaklı’daki kliniğimizde,
-            17 yıllık deneyimiyle uygulamayı doğrudan Dr. İzzet Gök yapar. İşlem değil,
+            18 yıllık deneyimiyle uygulamayı doğrudan Dr. İzzet Gök yapar. İşlem değil,
             size özel çözüm.
           </p>
 
@@ -213,7 +213,7 @@ const BeylikduzuDudakDolgusu = () => {
               <Star className="w-4 h-4 fill-amber-400 text-amber-400" />
               {REVIEW_SUMMARY.averageRating.toFixed(1)} / 5 · {REVIEW_SUMMARY.totalCount} Google yorumu
             </span>
-            <span className="inline-flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-emerald-500" /> 17 yıllık hekim</span>
+            <span className="inline-flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-emerald-500" /> 18 yıllık hekim</span>
             <span className="inline-flex items-center gap-1.5"><Sparkles className="w-4 h-4 text-emerald-500" /> Doğal &amp; geri dönüşümlü</span>
           </div>
         </div>
@@ -347,7 +347,7 @@ const BeylikduzuDudakDolgusu = () => {
               </div>
               <div className="flex items-center gap-3">
                 <Clock className="w-6 h-6 text-emerald-500 flex-shrink-0" />
-                <p className="text-base text-slate-700">Pazartesi–Cumartesi: 10:00 – 18:00</p>
+                <p className="text-base text-slate-700">Pazartesi–Cumartesi: 08:30 – 20:00</p>
               </div>
             </div>
             <a href={MAPS_URL} target="_blank" rel="noopener noreferrer"
@@ -423,7 +423,7 @@ const BeylikduzuDudakDolgusu = () => {
             Doğal ve dengeli dudaklar için ilk adım
           </h2>
           <p className="text-white/90 text-lg mb-8 max-w-xl mx-auto leading-relaxed">
-            Beylikdüzü’nde, 17 yıllık hekim deneyimiyle. Önce ücretsiz ön görüşme —
+            Beylikdüzü’nde, 18 yıllık hekim deneyimiyle. Önce ücretsiz ön görüşme —
             karar tamamen sizin.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">

@@ -45,7 +45,7 @@ const REASONS = [
   },
   {
     icon: ShieldCheck,
-    title: '17 yıllık hekim deneyimi',
+    title: '18 yıllık hekim deneyimi',
     text: 'Yüz haritalaması ve protokolü doğrudan Dr. İzzet Gök planlar ve uygular. İleri düzey bir işlem — hekimin deneyimi burada belirleyicidir.',
   },
   {
@@ -70,7 +70,7 @@ const FAQ = [
   },
   {
     q: 'Beylikdüzü’nde sıvı yüz germeyi nerede / hangi doktora yaptırabilirim?',
-    a: 'Kliniğimiz Kavaklı Mahallesi Olimpiyat Caddesi’nde (Marmara Evleri-4 Sitesi altı) yer alır. Yüz haritalaması ve uygulamayı 17 yıllık deneyimiyle doğrudan Dr. İzzet Gök yapar. Randevu için WhatsApp veya telefon yeterli.',
+    a: 'Kliniğimiz Kavaklı Mahallesi Olimpiyat Caddesi’nde (Marmara Evleri-4 Sitesi altı) yer alır. Yüz haritalaması ve uygulamayı 18 yıllık deneyimiyle doğrudan Dr. İzzet Gök yapar. Randevu için WhatsApp veya telefon yeterli.',
   },
   {
     q: 'Randevu nasıl alınır, hemen olur mu?',
@@ -92,9 +92,9 @@ const FAQ = [
 
 const BeylikduzuSiviYuzGerme = () => {
   useSeo({
-    title: 'Beylikdüzü Sıvı Yüz Germe (Liquid Facelift) — Randevu | Dr. İzzet Gök',
+    title: 'Beylikdüzü Sıvı Yüz Germe: Bıçaksız | Dr. İzzet Gök',
     description:
-      'Beylikdüzü’nde sıvı yüz germe (liquid facelift): bıçaksız, cerrahisiz yüz germe. 8 nokta tekniği, botoks + dolgu. 17 yıllık hekim Dr. İzzet Gök. Ön görüşme için WhatsApp.',
+      'Ameliyatsız yüz germe: 8 nokta tekniğiyle botoks ve dolgu birlikte. Kavaklı’daki klinikte ücretsiz ön görüşme.',
     canonical: CANONICAL,
     ogImage: 'https://www.drizzetgok.com/images/og-card.jpg',
   });
@@ -191,7 +191,7 @@ const BeylikduzuSiviYuzGerme = () => {
           </h1>
           <p className="text-lg md:text-xl text-slate-600 leading-relaxed mb-8 max-w-2xl mx-auto">
             Bıçaksız, cerrahisiz yüz germe (liquid facelift). 8 nokta tekniğiyle botoks ve
-            dolgunun birlikte planlandığı ileri protokolü, 17 yıllık deneyimiyle doğrudan
+            dolgunun birlikte planlandığı ileri protokolü, 18 yıllık deneyimiyle doğrudan
             Dr. İzzet Gök uygular. İşlem değil, size özel çözüm.
           </p>
 
@@ -212,7 +212,7 @@ const BeylikduzuSiviYuzGerme = () => {
               <Star className="w-4 h-4 fill-amber-400 text-amber-400" />
               {REVIEW_SUMMARY.averageRating.toFixed(1)} / 5 · {REVIEW_SUMMARY.totalCount} Google yorumu
             </span>
-            <span className="inline-flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-emerald-500" /> 17 yıllık hekim</span>
+            <span className="inline-flex items-center gap-1.5"><ShieldCheck className="w-4 h-4 text-emerald-500" /> 18 yıllık hekim</span>
             <span className="inline-flex items-center gap-1.5"><Sparkles className="w-4 h-4 text-emerald-500" /> Cerrahisiz · 12-18 ay</span>
           </div>
         </div>
@@ -346,7 +346,7 @@ const BeylikduzuSiviYuzGerme = () => {
               </div>
               <div className="flex items-center gap-3">
                 <Clock className="w-6 h-6 text-emerald-500 flex-shrink-0" />
-                <p className="text-base text-slate-700">Pazartesi–Cumartesi: 10:00 – 18:00</p>
+                <p className="text-base text-slate-700">Pazartesi–Cumartesi: 08:30 – 20:00</p>
               </div>
             </div>
             <a href={MAPS_URL} target="_blank" rel="noopener noreferrer"
@@ -422,7 +422,7 @@ const BeylikduzuSiviYuzGerme = () => {
             Cerrahisiz, daha dinç bir yüz için ilk adım
           </h2>
           <p className="text-white/90 text-lg mb-8 max-w-xl mx-auto leading-relaxed">
-            Beylikdüzü’nde, 17 yıllık hekim deneyimiyle. Önce ücretsiz ön görüşme ve yüz
+            Beylikdüzü’nde, 18 yıllık hekim deneyimiyle. Önce ücretsiz ön görüşme ve yüz
             analizi — karar tamamen sizin.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">

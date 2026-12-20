@@ -16,6 +16,11 @@
       "continue": true
     },
     {
+      "src": "/pages/bio(\\.html)?/?",
+      "headers": { "X-Robots-Tag": "noindex, follow" },
+      "continue": true
+    },
+    {
       "src": "/assets/(.*)",
       "headers": { "Cache-Control": "public, max-age=31536000, immutable" },
       "continue": true
@@ -23,6 +28,10 @@
     {
       "src": "/dudak-dolgusu-randevu/?",
       "dest": "/dudak-dolgusu-randevu.html"
+    },
+    {
+      "src": "/mezoterapi-randevu/?",
+      "dest": "/mezoterapi-randevu.html"
     },
     {
       "src": "/pages/bio/?",
@@ -37,7 +46,7 @@
       "dest": "/410.html"
     },
     {
-      "src": "/(anasayfa|hakkimda|hizmetler|sss|iletisim)/?",
+      "src": "/(anasayfa|hakkimda|hizmetler|sss|iletisim|gizlilik)/?",
       "dest": "/index.html"
     },
     {

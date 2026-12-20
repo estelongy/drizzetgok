@@ -25,7 +25,17 @@ export type GuideData = {
   excerpt: string;        // meta description + hero alt metin
   heroEyebrow: string;    // hero üst etiket (ör. "Medikal Estetik Rehberi")
   readingMinutes: number;
-  updated: string;        // ISO tarih
+  updated: string;        // ISO tarih — yazının İLK yayın günü (datePublished)
+  /**
+   * İçeriğin SON gerçekten değiştiği gün (dateModified). Yoksa `updated` kullanılır.
+   *
+   * NEDEN AYRI (4 Aralık 2026): JSON-LD'de datePublished ve dateModified aynı
+   * alandan geliyordu. Bir yazıyı güncelleyince yayın tarihi de değişiyordu —
+   * Google'a "bu yazı bugün yazıldı" demek oluyordu. Google ikisini ayrı okur:
+   * biri yazının yaşı, öteki güncelliği. Aynı değeri vermek ikisini de
+   * değersizleştirir.
+   */
+  revised?: string;
   relatedServiceSlug?: string; // ilgili hizmet sayfası slug'ı
   relatedGuides?: string[];    // iç linkleme — ilgili rehber slug'ları (konu kümesi); boşsa aynı kategoriden otomatik
   color: string;          // tailwind gradient (hizmetle uyumlu)
@@ -37,9 +47,9 @@ export const GUIDES: GuideData[] = [
     slug: 'botoks-nedir',
     category: 'Botoks',
     title: 'Botoks Nedir, Nasıl Çalışır? — Kapsamlı Rehber',
-    metaTitle: 'Botoks Nedir, Nasıl Çalışır? Etki Süresi ve Uygulama | Dr. İzzet Gök',
+    metaTitle: 'Botoks Nedir, Kaç Ay Gider? Donuk Yüz Yapar mı | Dr. İzzet Gök',
     excerpt:
-      'Botoksun ne olduğu, nasıl çalıştığı, hangi bölgelere uygulandığı ve sık sorulanlar — Dr. İzzet Gök kontrolünde, anlaşılır ve görsel anlatımla.',
+      'Botoks nasıl çalışır, hangi bölgelere uygulanır, etkisi ne kadar sürer? Mimik kaybolmadan doğal sonuç almanın yolu.',
     heroEyebrow: 'Medikal Estetik Rehberi',
     readingMinutes: 6,
     updated: '2026-06-18',
@@ -176,7 +186,7 @@ export const GUIDES: GuideData[] = [
     title: 'Masseter Botoksu: Çene İnceltme ve Diş Sıkma Tedavisi',
     metaTitle: 'Masseter Botoksu Nedir? Çene İnceltme ve Diş Sıkma | Dr. İzzet Gök',
     excerpt:
-      'Masseter (çiğneme) kası botoksu hem alt yüzü inceltir hem de diş sıkma ve çene ağrısını rahatlatır. Mekanizması, etki süreci, kimlere uygun olduğu — Dr. İzzet Gök kontrolünde, görsel anlatımla.',
+      'Çiğneme kası botoksu alt yüzü inceltir, diş sıkmayı ve çene ağrısını rahatlatır. Kimlere uygun, kaç ay sürer?',
     heroEyebrow: 'Medikal Estetik Rehberi',
     readingMinutes: 8,
     updated: '2026-06-19',
@@ -325,9 +335,15 @@ export const GUIDES: GuideData[] = [
     slug: 'terleme-botoksu',
     category: 'Botoks',
     title: 'Terleme Botoksu (Hiperhidroz): Bölgelere Göre Tedavi Rehberi',
-    metaTitle: 'Terleme Botoksu Nedir? Koltuk Altı, El, Ayak — Hiperhidroz | Dr. İzzet Gök',
+    // ARAMA DİLİ — ölçüldü 4 Aralık 2026. Sayfa doğru konuları ANLATIYOR ama
+    // insanın yazdığı kelimelerle değil: "avuç içi" diye yazılmış, insanlar
+    // "el botoksu" arıyor (31 gösterim). Küme: terleme botoksu 32 · el botoksu 31 ·
+    // el terleme botoksu 13 · avuç içi botoks 12 · ayak terleme botoksu 7 ·
+    // hiperhidroz botoks 7 — hepsi sıfır tık, sıra 19-81. Buna karşılık
+    // "ankara terleme botoksu" 4 tık getiriyor: konu tutuyor, sayfa görünmüyor.
+    metaTitle: 'Terleme Botoksu Nedir, Kaç Ay Gider? El, Koltuk Altı, Ayak | Dr. İzzet Gök',
     excerpt:
-      'Aşırı terleme (hiperhidroz) botoks ile nasıl tedavi edilir? Koltuk altı, avuç içi, ayak tabanı ve yüz bölgelerine göre mekanizma, etki süresi ve sık sorulanlar — Dr. İzzet Gök kontrolünde, görsel anlatımla.',
+      'Aşırı terleme (hiperhidroz) botoksla durur mu? El ve avuç içi, koltuk altı, ayak tabanı — etki süresi, uygulama ve sık sorulanlar.',
     heroEyebrow: 'Medikal Estetik Rehberi',
     readingMinutes: 9,
     updated: '2026-06-19',
@@ -508,9 +524,9 @@ export const GUIDES: GuideData[] = [
     slug: 'dolgu',
     category: 'Dolgu',
     title: 'Yüz Dolgusu Nedir? Türleri, Bölgeleri ve Bilmeniz Gerekenler',
-    metaTitle: 'Yüz Dolgusu Nedir? Dolgu Çeşitleri, Bölgeler ve Etki Süresi | Dr. İzzet Gök',
+    metaTitle: 'Yüz Dolgusu Nedir, Kaç Ay Kalır? Çeşitleri | Dr. İzzet Gök',
     excerpt:
-      'Yüz dolgusu (filler) nedir, hangi türleri vardır (hyaluronik asit, kalsiyum hidroksiapatit, kollajen uyarıcılar), hangi bölgelere uygulanır ve güvenli midir? Dr. İzzet Gök kontrolünde, bilimsel dayanaklı ve görsel anlatımla.',
+      'Hangi dolgu nereye uygulanır, ne kadar kalır, güvenli mi? Hyaluronik asit ve kolajen uyarıcılar arasındaki fark.',
     heroEyebrow: 'Medikal Estetik Rehberi',
     readingMinutes: 10,
     updated: '2026-06-22',
@@ -698,9 +714,9 @@ export const GUIDES: GuideData[] = [
     slug: 'ha-biyostimulator-farki',
     category: 'Dolgu',
     title: 'HA mı, Biyostimülatör mü? Dolgularda Bilimsel Fark',
-    metaTitle: 'HA mı Biyostimülatör mü? Hyaluronik Asit ve Kollajen Uyarıcı Dolgu Farkı | Dr. İzzet Gök',
+    metaTitle: 'HA Dolgu mu Biyostimülatör mü? Hangisi Size Uygun | Dr. İzzet Gök',
     excerpt:
-      'Hyaluronik asit (HA) dolgular ile biyostimülatör (kollajen uyarıcı) dolgular arasındaki fark mekanizma düzeyinde nedir? Çapraz bağ ve reolojiden neokolajeneze, sıvı yüz germedeki rollerine kadar — Dr. İzzet Gök kontrolünde, bilimsel dayanaklı.',
+      'Biri hacmi anında doldurur, diğeri cildin kendi kolajenini üretmesini sağlar. Hangisi size uygun, nasıl seçilir?',
     heroEyebrow: 'Medikal Estetik Rehberi',
     readingMinutes: 11,
     updated: '2026-06-24',
@@ -867,9 +883,9 @@ export const GUIDES: GuideData[] = [
     slug: 'dudak-dolgusu',
     category: 'Dolgu',
     title: 'Dudak Dolgusu: Doğal Sonuç, Süreç ve Güvenlik Rehberi',
-    metaTitle: 'Dudak Dolgusu Nedir? Nasıl Yapılır, Kaç Ay Kalır, Geri Alınır mı? | Dr. İzzet Gök',
+    metaTitle: 'Dudak Dolgusu Nedir, Kaç Ay Gider? | Beylikdüzü Dr. İzzet Gök',
     excerpt:
-      'Dudak dolgusu (lip filler) nedir, nasıl uygulanır, kaç ay kalır ve güvenli midir? Doğal sonuç, etki süresi, şişlik-morluk süreci ve dudak anatomisinin güvenlik açısından önemi — Dr. İzzet Gök kontrolünde, bilimsel dayanaklı.',
+      'Dudak dolgusu nasıl yapılır, kaç ay kalır, geri alınır mı? Doğru miktar ve sırıtmayan sonuç için bilmeniz gerekenler.',
     heroEyebrow: 'Medikal Estetik Rehberi',
     readingMinutes: 9,
     updated: '2026-06-24',
@@ -993,9 +1009,9 @@ export const GUIDES: GuideData[] = [
     slug: 'sivi-yuz-germe-nedir',
     category: 'Sıvı Yüz Germe',
     title: 'Sıvı Yüz Germe (Liquid Facelift) Nedir? — Kapsamlı Rehber',
-    metaTitle: 'Sıvı Yüz Germe Nedir? Nasıl Yapılır, Kaç Ay Kalır, Kimlere Uygun? | Dr. İzzet Gök',
+    metaTitle: 'Sıvı Yüz Germe (Liquid Facelift) Nedir, Kaç Ay Sürer? | Dr. İzzet Gök',
     excerpt:
-      'Sıvı yüz germe (liquid facelift) nedir, nasıl çalışır, ameliyattan farkı nedir ve kimlere uygundur? Yüz yaşlanmasının katman katman mekanizması, 8 nokta / MD Codes tekniği, botoks-dolgu-biyostimülatör sinerjisi — Dr. İzzet Gök kontrolünde, bilimsel dayanaklı ve görsel anlatımla.',
+      'Bıçaksız yüz germe nasıl yapılır, kimlere uygun, kaç ay kalır? Dolgu, botoks ve kolajen uyarıcının birlikte planı.',
     heroEyebrow: 'Medikal Estetik Rehberi',
     readingMinutes: 13,
     updated: '2026-09-01',
@@ -1177,9 +1193,9 @@ export const GUIDES: GuideData[] = [
     slug: 'caha-radiesse-nedir',
     category: 'Biyostimülatör',
     title: 'Kalsiyum Hidroksiapatit Rehberi — CaHA Nedir? Biyostimülatörler (Radiesse, Novuma, HArmonyCa, Calhydra, Facetem vb.)',
-    metaTitle: 'CaHA Nedir? Radiesse, Novuma, HArmonyCa, Facetem, Calhydra — Kolajen Uyarıcı Dolgu | Dr. İzzet Gök',
+    metaTitle: 'CaHA Nedir? Radiesse, Novuma, Calhydra Farkı | Dr. İzzet Gök',
     excerpt:
-      'CaHA (kalsiyum hidroksiapatit) nedir, nasıl kolajen uyarır ve HA dolgudan farkı nedir? Radiesse, Novuma, HArmonyCa, Facetem, Calhydra gibi markalar; mekanotransdüksiyon, hiperdilüe uygulama ve etki süresi — Dr. İzzet Gök kontrolünde, bilimsel dayanaklı.',
+      'Kalsiyum hidroksiapatit cildin kendi kolajenini uyarır. Radiesse, Novuma, Calhydra farkı ve etki süresi.',
     heroEyebrow: 'Medikal Estetik Rehberi',
     readingMinutes: 10,
     updated: '2026-09-04',
@@ -1331,9 +1347,9 @@ export const GUIDES: GuideData[] = [
     slug: 'plla-sculptra-nedir',
     category: 'Biyostimülatör',
     title: 'Poli-L-Laktik Asit Rehberi — PLLA Nedir? Biyostimülatörler (Sculptra, Lanluma, AestheFill vb.)',
-    metaTitle: 'PLLA Nedir? Sculptra, Lanluma, AestheFill — Kolajen Uyarıcı, Kaç Seans, Kaç Ay Kalır? | Dr. İzzet Gök',
+    metaTitle: 'PLLA (Poli-L-Laktik Asit) Nedir? Sculptra Kaç Seans | Dr. İzzet Gök',
     excerpt:
-      'PLLA (poli-L-laktik asit / Sculptra) nedir, nasıl kademeli kolajen uyarır ve neden anında hacim vermez? Makrofaj-fibroblast mekanizması, çoklu seans mantığı, etki süresi ve CaHA-PCL farkı — Dr. İzzet Gök kontrolünde, bilimsel dayanaklı.',
+      'Poli-L-laktik asit kolajen üretimini aylar içinde artırır. Sculptra, Lanluma, AestheFill: kaç seans, ne kadar kalır?',
     heroEyebrow: 'Medikal Estetik Rehberi',
     readingMinutes: 10,
     updated: '2026-09-04',
@@ -1480,9 +1496,9 @@ export const GUIDES: GuideData[] = [
     slug: 'pcl-ellanse-nedir',
     category: 'Biyostimülatör',
     title: 'Polikaprolakton Rehberi — PCL Nedir? Biyostimülatörler (Ellansé, Gouri vb.)',
-    metaTitle: 'PCL Nedir? Ellansé, Gouri — Hem Anında Hacim Hem Kolajen, Kaç Ay Kalır? | Dr. İzzet Gök',
+    metaTitle: 'PCL (Polikaprolakton) Nedir? Ellansé Kaç Ay Kalır | Dr. İzzet Gök',
     excerpt:
-      'PCL (polikaprolakton / Ellansé) nedir, nasıl hem anında hacim hem uzun süreli kolajen sağlar? Mikroküre-jel yapısı, Ellansé S/M süre farkı, etki mekanizması ve CaHA-PLLA karşılaştırması — Dr. İzzet Gök kontrolünde, bilimsel dayanaklı.',
+      'Polikaprolakton hem anında hacim verir hem kolajen uyarır. Ellansé ve Gouri: etki süresi ve kimlere uygun olduğu.',
     heroEyebrow: 'Medikal Estetik Rehberi',
     readingMinutes: 9,
     updated: '2026-09-04',
@@ -1628,9 +1644,9 @@ export const GUIDES: GuideData[] = [
     slug: 'dogal-estetik-nedir',
     category: 'Doğal Estetik',
     title: 'Doğal Estetik Nedir?',
-    metaTitle: 'Doğal Estetik Nedir? Bilimsel ve Bütüncül Bir Bakış | Dr. İzzet Gök',
+    metaTitle: 'Doğal Estetik Nedir? Belli Olmayan Sonuç Nasıl Alınır | Dr. İzzet Gök',
     excerpt:
-      'Doğal estetik nedir, bilim ne diyor? Güzelliğin bir formüle indirgenemeyeceğini; algı, doku, yaşlanma, beklenti ve kişiye özgü dengeyi bütüncül biçimde ele alan, kaynaklara dayalı bir rehber.',
+      'Doğal estetik işlemi gizlemek değil, yüze yeni bir şey eklememektir. Zamanın eksilttiğini tamamlamanın bilimi.',
     heroEyebrow: 'Doğal Estetik Rehberi',
     readingMinutes: 8,
     updated: '2026-09-19',

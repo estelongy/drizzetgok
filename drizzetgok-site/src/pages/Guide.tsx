@@ -362,7 +362,7 @@ const Guide = () => {
       headline: deepForSeo ? deepForSeo.title : guide.title,
       description: deepForSeo?.excerpt ?? guide.excerpt,
       datePublished: guide.updated,
-      dateModified: guide.updated,
+      dateModified: guide.revised ?? guide.updated,
       inLanguage: 'tr-TR',
       url: deepForSeo
         ? `https://www.drizzetgok.com/rehber/${deepForSeo.slug}`
@@ -503,7 +503,9 @@ const Guide = () => {
           <div className="flex items-center justify-center gap-5 text-base text-slate-400">
             <span className="inline-flex items-center gap-1.5"><Clock className="w-4 h-4" /> {guide.readingMinutes} dk okuma</span>
             <span className="inline-flex items-center gap-1.5">
-              <Calendar className="w-4 h-4" /> Güncelleme: {new Date(guide.updated).toLocaleDateString('tr-TR', { year: 'numeric', month: 'long', day: 'numeric' })}
+              {/* Okura görünen tarih, JSON-LD'deki dateModified ile aynı olmalı:
+                  Google'a Aralık deyip sayfada Haziran yazmak tutarsızlıktır. */}
+              <Calendar className="w-4 h-4" /> Güncelleme: {new Date(guide.revised ?? guide.updated).toLocaleDateString('tr-TR', { year: 'numeric', month: 'long', day: 'numeric' })}
             </span>
           </div>
         </div>

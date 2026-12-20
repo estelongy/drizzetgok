@@ -365,6 +365,12 @@
         gtag('event', 'conversion', { send_to: 'AW-18433594915/AOtYCJGmzvAcEKOs6dVE' });
         gtag('event', 'conversion', { send_to: 'AW-17990373188/7VMKCPeN0oYcEMSevYJD' });
         gtag('event', a.href.indexOf('tel:') === 0 ? 'telefon_tiklama' : 'whatsapp_tiklama');
+        // P.Max hesabinda (3375464642) ayri olculen gercek musteri sinyalleri.
+        // Eklendi 20 Aralik: o hesapta 30 gun boyunca "Giden tiklama" disinda
+        // hicbir sinyal yoktu; 117 donusumun 109'u sadece bir tiklamaydi.
+        gtag('event', 'conversion', { send_to: a.href.indexOf('tel:') === 0
+          ? 'AW-18433594915/YvNvCNn21dAdEKOs6dVE'
+          : 'AW-18433594915/GSbbCNb21dAdEKOs6dVE' });
       }
     }, true);
   </script>

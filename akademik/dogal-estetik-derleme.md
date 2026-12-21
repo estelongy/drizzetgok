@@ -172,4 +172,64 @@ Bu ayrım bir kelime oyunu değil, doğal estetiğin kavramsal çekirdeğidir. "
 
 ---
 
-*Belge sürümü: 0.2 — Giriş + Bölüm 2 (tam) + Bölüm 3 (kısmi) + işlenmemiş araştırma notu (Bölüm 4 "Kişinin Normali" için "normal kavramı / kişisel referans aralığı" malzemesi). Sonraki sürümlerde Bölüm 3 tamamlanacak, ardından site rehberinin kalan uyduları (kişinin normali, yaşlanma, zihin/beklenti, moda mı kalıcı değer mi) akademik bölümler hâline getirilecektir.*
+### NOT B — Bölüm 4'ün TEZ ÇEKİRDEĞİ: "Normaller buluşması" (yazarın özgün çerçevesi)
+
+> Bu, Bölüm 4'ün ("Kişinin Normali Nedir?") ana tezi olarak geliştirilecek çerçevedir. Hekim-yazarın klinik muayene sezgisinden doğdu, 21 Aralık 2026'da literatürle sınandı. Aşağıda: (a) çerçevenin kendisi, (b) bilimsel dayanağı, (c) dürüstlük sınırları.
+
+#### (a) Çerçeve: altı katmanlı değerlendirme + öznel eksen
+
+Bir yüzde "düzeltilecek bir şey var mı?" sorusu, önce bir **klinik kontrol listesiyle** yanıtlanır; sonra bu listeye **kişinin kendi gözünden** ikinci bir bakış eklenir.
+
+**Yapısal / statik eksen (yüz dururken):**
+1. **Patoloji yok** — tedavi gerektiren bir hastalık (akne, akne skarı, ikter, yaşa göre belirgin kuruluk/kırışıklık gibi dermatolojik tablolar dahil) bulunmuyor.
+2. **Estetik / kozmetik kusur yok** — düzeltme istenecek belirgin bir orantısızlık ya da defekt yok.
+3. **Belirgin asimetri yok** — "görünüm bozukluğu" sayılacak düzeyde asimetri yok (hafif, olağan asimetriler hariç).
+4. **Cilt olağan ve sağlıklı** — cilt kendi yaşına uygun, sağlıklı görünümde. (Not: yazarın tanımında 4, aslında 1'in bir alt-başlığıdır; cilt sorunları zaten "patoloji" sayılır. Muayenede ayrı vurgulandığı için liste olarak tutulur.)
+
+**İşlevsel / dinamik eksen (yüz hareket ederken):**
+5. **Fonksiyonel patoloji yok** — yüz yalnızca dururken değil, hareket ederken de işlevini görüyor (dudak konuşma/kapanma, göz kapanması, çene kapanış-çiğneme, mimik). Statik muayenenin yakalayamadığı boyut; ancak gülümsetme/konuşturma/göz kapatma ile ortaya çıkar.
+
+**Öznel eksen (kişinin kendi yaşantısı):**
+6. **Bulguların "normal" sayılması, kişinin yaşamındaki karşılığına bağlıdır.** Tıbben her şey yolunda olsa bile kişi gerçekten rahatsızsa, ya da bir bulgu olsa bile kişi umursamıyorsa, "normal" tek taraftan okunamaz.
+
+**Çekirdek önerme (yazarın cümlesi):** *"Tıbbi açıdan fonksiyonel ise normaldir; ama kişi açısından rahatsızlık oluşturuyorsa anormaldir. Ya da tersi."* Yani normal, tek bir ölçüt değil; **tıbbi/fonksiyonel normal** ile **kişinin öznel normalinin** aynı tabloda buluştuğu (ya da çatıştığı) yerdir. Buna "normaller buluşması" denir.
+
+**Buluşma/çatışma tablosu:**
+
+| Tıbbi/fonksiyonel | Kişinin öznel algısı | Durum | Doğru yaklaşım |
+|---|---|---|---|
+| Normal | Normal (huzurlu) | Gerçek normal | Dokunma |
+| Normal | Anormal (rahatsız) | Çatışma | Önce anla/konuş; **objektif bulgu yoksa müdahale değil** |
+| Anormal (bulgu var) | Normal (umursamıyor) | Çatışma | Bilgilendir, dayatma; kişinin tercihi |
+| Anormal | Anormal | Gerçek anormal | Düzeltme meşru |
+
+**Dürüstlük koşulu (çerçevenin kötüye kullanımını önleyen fren):** "Kişi rahatsızsa anormaldir" tek başına müdahale için yeterli değildir. Rahatsızlığa yol açan **objektif bir bulgu** varsa normal değildir ve düzeltme meşrudur. Bulgu yokken yalnızca çöküntü varsa, bu yüzün değil algının/beklentinin alanıdır; yön psikiyatri/değerlendirmedir, bisturi değil. (Bu, "bazen en doğru işlem hiçbir işlem yapmamaktır" ilkesinin çekirdeği.)
+
+#### (b) Bilimsel dayanak
+
+Çerçeve "havada" değil; iki yerleşik bilimsel zemine oturuyor:
+
+1. **"Normal çok katmanlıdır" / disease–illness ayrımı.** Tıp felsefesinde "hastalık" (disease) = bedenin ölçülebilir, değer-içermeyen işlev bozukluğu (Boorse'un biyoistatistiksel teorisi); "hastalık-deneyimi" (illness) = kişiye göre istenmeyen, kısıtlayan, değer-yüklü durum. Yazarın "tıbbi normal" ve "kişinin öznel normali" ayrımı, bu disease/illness ayrımının birebir klinik karşılığıdır (Stanford Encyclopedia of Philosophy, "Concepts of Health and Disease"). "Normal"in tek uzlaşılmış tanımı yoktur; natüralizm–normativizm tartışması açıktır.
+
+2. **Objektif bulgu ≠ öznel sıkıntı (en güçlü destek).** Psikodermatoloji ve estetik literatürü, "bulgu ne kadar büyükse sıkıntı o kadar büyüktür" varsayımını reddediyor:
+   - Yüz lipoatrofisi çalışmasında objektif bozukluk ölçümleri psikolojik sonucu öngörmedi; yalnızca hastanın kendi değerlendirmesi öngördü (Clarke et al., *Body Image* 2007, S1740-1445(07)00065-4).
+   - Bir dermatoloji derlemesi, hekimin "hastanın öznel değerlendirmesi ile objektif muayene arasında belirgin uyuşmazlık var mı?" diye özellikle not etmesini öneriyor; bu uyuşmazlık beden algısı patolojisine/psikiyatrik ek duruma işaret edebilir (Clinics in Dermatology, cutaneous body image, S0738-081X(11)00336-1). → tablonun "çatışma" satırlarının klinik karşılığı.
+   - Estetik cerrahide objektif yüz oranı değişimi ile hasta memnuniyeti (ROE) arasında güçlü korelasyon yok.
+
+**Sentez (yazarın özgün katkısı):** Literatürde bu iki gerçek (normal çok-katmanlıdır; bulgu ve sıkıntı ayrışır) genelde AYRI AYRI tartışılır. Yazarın katkısı, bunları tek bir **hekim karar aracına** ("buluşma/çatışma tablosu") birleştirmesidir. Parçalar kanıtlı; birleştirme biçimi özgün ve savunulabilir.
+
+#### (c) Dürüstlük sınırları (abartmadan)
+
+- Objektif–öznel uyuşmazlık kanıtlarının çoğu küçük/tek-merkezli ve bir kısmı ~20 yıllık; bazıları başka alanlardan (lipoatrofi, sedef) geliyor. "Minimal estetik kusur + yüksek memnuniyet" senaryosunu DOĞRUDAN test eden çalışma bulunamadı: o kutu bir çıkarımdır, kanıt değil.
+- "Normal"in tek tanımı olmadığı felsefi olarak yerleşik; ama herkesin uzlaştığı tanım da yok (natüralizm vs normativizm açık).
+
+**Doğrulanacak/çıkarılacak kaynaklar (Bölüm 4 yazılırken birincil metinden teyit):**
+- Boorse C. (biyoistatistiksel teori; disease/illness) — *Stanford Encyclopedia of Philosophy, Concepts of Health and Disease*'ten künye birincil metne bağlanacak.
+- Clarke A, et al. Does severity predict distress? ... facial lipoatrophy. *Body Image* 2007.
+- Cutaneous body image dissatisfaction derlemesi. *Clinics in Dermatology* 2011/2012.
+- WHO 1948 sağlık tanımı (sağlık = yalnızca hastalığın yokluğu değil) — biyopsikososyal/pozitif sağlık dayanağı; Engel'in biyopsikososyal modeli eklenebilir.
+- ⚠️ ROE (Rhinoplasty Outcome Evaluation) objektif–memnuniyet ayrışması için birincil çalışma teyidi.
+
+---
+
+*Belge sürümü: 0.3 — Giriş + Bölüm 2 (tam) + Bölüm 3 (kısmi) + NOT A (normal kavramı / kişisel referans aralığı) + NOT B (Bölüm 4 tez çekirdeği: "normaller buluşması" altı katmanlı çerçeve + disease/illness + objektif–öznel uyuşmazlık + buluşma/çatışma tablosu). Sonraki sürümlerde Bölüm 3 tamamlanacak, NOT A ve NOT B birleşik "Bölüm 4: Kişinin Normali"ne dönüştürülecek; ardından kalan uydular (yaşlanma, zihin/beklenti, moda mı kalıcı değer mi) akademik bölümler hâline getirilecektir.*

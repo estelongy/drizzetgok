@@ -1650,6 +1650,7 @@ export const GUIDES: GuideData[] = [
     heroEyebrow: 'Doğal Estetik Rehberi',
     readingMinutes: 8,
     updated: '2026-09-19',
+    revised: '2026-12-21',
     relatedServiceSlug: 'dudak-dolgusu',
     relatedGuides: ['dudak-dolgusu', 'ha-biyostimulator-farki', 'dolgu'],
     color: 'from-teal-500 to-emerald-500',

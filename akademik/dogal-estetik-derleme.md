@@ -133,4 +133,43 @@ Bu ayrım bir kelime oyunu değil, doğal estetiğin kavramsal çekirdeğidir. "
 
 ---
 
-*Belge sürümü: 0.1 — Giriş + Bölüm 2 (tam) + Bölüm 3 (kısmi). Sonraki sürümlerde Bölüm 3 tamamlanacak, ardından site rehberinin kalan uyduları (kişinin normali, yaşlanma, zihin/beklenti, moda mı kalıcı değer mi) akademik bölümler hâline getirilecektir.*
+## İşlenmemiş araştırma notları (sonraki bölümler için)
+
+> Bu bölüm, henüz makale gövdesine işlenmemiş, doğrulanmış araştırma malzemesidir. Taslak yazımında kaynak olarak kullanılacak; nihai metinde değildir.
+
+### NOT A — "Kişinin normali" için Bölüm 4 hazırlığı: Bilim normal için bir kriter koyuyor mu?
+
+**Araştırma sorusu:** Bilim, "bir kişinin normali" için objektif bir kriter ortaya koyuyor mu? (21 Aralık 2026 taraması.)
+
+**Bulgu iki katmanlı; tek cümleyle "koyuyor" ya da "koymuyor" demek yanıltıcı olur.**
+
+**(1) Kavramsal/felsefi düzey — tek, objektif, evrensel kriter YOK.**
+- "Normal" kelimesinin tıpta tek ve uzlaşılmış bir tanımı yoktur; en az dört anlamda kullanılır: sağlık olarak normal, istatistiksel normal, ideal (ütopik) normal, süreç olarak normal (Normality in medicine: a critical review, PMC7161186).
+- Temel karışıklık: *istatistiksel normal* (sık görülen, ortalama; tipik olarak ortalama ± 2 SD, popülasyonun ~%95'i) ile *normatif normal* (olması gereken) sürekli birbirine karıştırılır; bunlar ayrı şeylerdir.
+- Canguilhem'in klasik itirazı: "normal kavramının kendisi normatiftir" ve fizyolojide bilimsel yöntemle belirlenebilen objektif bir norma indirgenemez.
+- Klinik dil uyarısı: sağlık profesyonelinin hastaya "normal" demesi bile sorunlu olabilir — "normalleştirmek bir varoluşa dayatmada bulunmaktır" (PMC8521090).
+- → Yani: "şu değer bu kişi için normaldir" diyen, her yerde geçerli tek bir objektif bilimsel kriter yok. Normal daima bir yargı katmanı taşır.
+
+**(2) Laboratuvar tıbbı düzeyi — ölçülebilir büyüklükler için kişi-bazlı SOMUT kriter VAR.**
+- "Kişisel referans aralığı" (personalized reference interval, prRI), Fraser & Harris'in biyolojik varyasyon çerçevesine dayanır (CCLM, prRI: from theory to practice; degruyter cclm-2021-1066).
+- Mantık: her ölçülebilir değer kişinin kendi *homeostatik ayar noktası* (set point) etrafında dalgalanır. İki varyasyon ayrılır: kişi-içi (CV_I) ve kişiler-arası (CV_G).
+- Formül: prRI = HSP ± TV_set (kişinin ayar noktası ± kendi toplam varyasyonu).
+- **Kilit bulgu (bu bölümün kalbi):** bir kişinin kendi normal aralığı, çoğu analitte popülasyon referans aralığının yalnızca küçük bir bölümünü kaplar. Dolayısıyla "toplum normali içinde" görünen bir değer o kişi için anormal olabilir; popülasyon aralığına bakmak kişisel sapmayı gizleyebilir (ADLM 2025 commentary; myadlm podcast).
+- Örneklem: ayar noktasını kestirmek için çoğu durumda 1–4 önceki ölçüm yeterli bulunmuştur. ⚠️ Ayar noktalarının zaman içinde kararlılığı "son veriler öyle gösteriyor" düzeyinde; henüz yerleşmiş değil.
+
+**Sentez (makalede kurulacak tez):** Bilim "kişinin normalini" iki şartla tanımlayabiliyor: (a) büyüklük *ölçülebilir ve fizyolojik* olmalı; orada "kişinin ayar noktası ± kendi varyasyonu" diye matematiksel, kişi-bazlı bir kriter vardır. (b) Ama bu kriter "sağlıklı/ideal/olması gereken" anlamında bir norm DEĞİL; yalnızca "bu kişi için istikrarlı/beklenen" anlamındadır; "iyi" olup olmadığı ayrı bir yargıdır. Estetik/şekil/"güzel" gibi normatif büyüklükler için böyle bir ayar noktası çıkmaz; orada referans bir aralık ve bir yargıdır, tek bir sayı değil.
+
+**Rehberle ilişki:** Bu, site Uydu 3'ün ("Kişinin Normali Nedir?") tezini çürütmez, güçlendirir. Daha dürüst formülasyon: *"Bilim, ölçülebilir fizyolojik değerlerde kişinin kendi normalini (ayar noktasını) tanımlayabiliyor; ama estetik/şekil ölçülebilir bir ayar noktasına değil bir yargıya dayandığından, orada kişi-bazlı tek bir sayı çıkmaz."* (Bu nüans ileride hem makale Bölüm 4'e hem de istenirse Uydu 3'e tek berrak cümle olarak girebilir.)
+
+**Doğrulanacak/çıkarılacak kaynaklar (Bölüm 4 yazılırken birincil metinden teyit şart):**
+- Normality in medicine: a critical review. *(PMC7161186)* — normal'in 4 anlamı + tanım yokluğu.
+- Normality in medicine: an empirical elucidation. *(PMC9768910)*
+- "To Normalize is to Impose a Requirement on an Existence." *(PMC8521090)* — klinik dil uyarısı.
+- Fraser CG & Harris EK — biyolojik varyasyon, set point kavramı (birincil CCLM/Clin Chem metninden künye alınacak).
+- Personalized reference intervals: from theory to practice. *CCLM* 2021 (doi 10.1515/cclm-2021-1066).
+- ADLM 2025 — homeostatic set point kararlılığı ve kişisel aralığın popülasyon aralığını kısmen kapsaması.
+- ⚠️ Canguilhem (*Le Normal et le Pathologique*) — ikincil kaynaklardan alıntılandı; makalede birincil esere atıf yapılmalı.
+
+---
+
+*Belge sürümü: 0.2 — Giriş + Bölüm 2 (tam) + Bölüm 3 (kısmi) + işlenmemiş araştırma notu (Bölüm 4 "Kişinin Normali" için "normal kavramı / kişisel referans aralığı" malzemesi). Sonraki sürümlerde Bölüm 3 tamamlanacak, ardından site rehberinin kalan uyduları (kişinin normali, yaşlanma, zihin/beklenti, moda mı kalıcı değer mi) akademik bölümler hâline getirilecektir.*

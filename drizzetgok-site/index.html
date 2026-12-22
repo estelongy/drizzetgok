@@ -186,8 +186,10 @@
     }
     </script>
 
-    <!-- JSON-LD: BreadcrumbList -->
-    <script type="application/ld+json">
+    <!-- JSON-LD: BreadcrumbList — YALNIZ ANA SAYFA ICIN.
+         Prerender her route'u tarayicida acip tam HTML'i kaydettigi icin bu blok
+         butun sayfalara kopyalaniyordu; alt sayfalarda useSeo bunu id ile siler. -->
+    <script type="application/ld+json" id="genel-breadcrumb">
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -200,8 +202,9 @@
     }
     </script>
 
-    <!-- JSON-LD: FAQ (zero-click SERP avantajı + sesli arama) -->
-    <script type="application/ld+json">
+    <!-- JSON-LD: FAQ (zero-click SERP avantajı + sesli arama) — YALNIZ ANA SAYFA ICIN.
+         Alt sayfalarda useSeo bunu id ile siler; orada sayfanin kendi FAQ'i var. -->
+    <script type="application/ld+json" id="genel-faq">
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -250,8 +253,11 @@
     <div id="root"></div>
     <noscript>
       <div style="padding:24px;font-family:system-ui,sans-serif;max-width:720px;margin:0 auto">
-        <h1>Dr. İzzet Gök — Beylikdüzü Medikal Estetik</h1>
-        <p>18 yıllık deneyim ile etik ve doğal medikal estetik uygulamaları: Botoks, hyaluronik asit dolgu, mezoterapi, PRP, kimyasal peeling ve profesyonel cilt bakımı.</p>
+        <!-- H1 DEGIL, <p>: noscript icerigi prerender ciktisinda da duruyor ve her
+             sayfada ikinci bir H1 yapiyordu (olculdu 22 Aralik 2026, 31/31 sayfa).
+             Sayfanin gercek H1'i React tarafindan basilir. -->
+        <p style="font-size:1.6em;font-weight:700;margin:0 0 12px">Dr. İzzet Gök — Beylikdüzü Medikal Estetik</p>
+        <p>Etik ve doğal medikal estetik uygulamaları: Botoks, hyaluronik asit dolgu, mezoterapi, PRP, kimyasal peeling ve profesyonel cilt bakımı.</p>
         <p><strong>Adres:</strong> Beylikdüzü, İstanbul · <strong>Telefon:</strong> <a href="tel:+905524228485">+90 552 422 84 85</a> · <strong>Çalışma:</strong> Pazartesi-Cumartesi 08:30-20:00</p>
         <p>Bu site JavaScript gerektirir. Lütfen tarayıcınızda JavaScript'i etkinleştirin veya doğrudan <a href="tel:+905524228485">telefon</a> ya da <a href="https://wa.me/905524228485">WhatsApp</a> ile iletişime geçin.</p>
       </div>

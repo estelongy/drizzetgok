@@ -31,7 +31,7 @@ const ARAMA_OZEL: Record<string, { title: string; description: string; keywords?
   // Başlık yalnız "Dolgu" diyordu: arayan hangi dolgu olduğunu anlamıyor, tıklamıyor.
   // Yüz/dudak ayrımı ve kalıcılık sorusu başlığa taşındı.
   dolgu: {
-    title: 'Yüz Dolgusu Beylikdüzü: Hangi Bölge, Kaç Ay Kalır | Dr. İzzet Gök',
+    title: 'Yüz Dolgusu Beylikdüzü: Hangi Bölge, Kaç Ay Kalır',
     description: 'Elmacık, çene, dudak ve nazolabial dolgu. Hyalüronik asit, geri dönüşümlü, 9-18 ay kalıcı. Beylikdüzü Kavaklı’da Dr. İzzet Gök ile.',
     keywords: ['yüz dolgusu beylikdüzü', 'beylikdüzü dolgu', 'elmacık dolgusu', 'çene dolgusu',
                'nazolabial dolgu', 'hyalüronik asit dolgu', 'dr izzet gök'],
@@ -42,7 +42,7 @@ const ARAMA_OZEL: Record<string, { title: string; description: string; keywords?
   // (LOCAL_LANDING), bu sayfa bilgi niyetine cevap verir: "donuk yapar mı",
   // "kaç ay gider" — ölçümde bu iki soru arama kuyruğunda tekrarlıyor.
   botoks: {
-    title: 'Botoks: Kaç Ay Gider, Donuk Yapar mı? | Dr. İzzet Gök',
+    title: 'Botoks: Kaç Ay Gider, Donuk Yapar mı?',
     description: 'Alın, kaş arası ve kaz ayağı botoksu. Kişiye özel doz, 4-6 ay etki, ifadeyi dondurmadan. 18 yıllık hekim deneyimiyle Beylikdüzü’nde.',
     keywords: ['botoks nedir', 'botoks kaç ay gider', 'botoks donuk yapar mı', 'alın botoksu',
                'kaz ayağı botoksu', 'masseter botoks', 'dr izzet gök'],
@@ -53,7 +53,7 @@ const ARAMA_OZEL: Record<string, { title: string; description: string; keywords?
   // (features listesinde) ama başlık/açıklama hiç saçtan söz etmiyordu: insan
   // "saç" arayıp başlıkta "Mezoterapi" görünce kendi derdiyle ilgisiz sanıyor.
   mezoterapi: {
-    title: 'Saç ve Cilt Mezoterapisi Beylikdüzü | Dr. İzzet Gök',
+    title: 'Saç ve Cilt Mezoterapisi Beylikdüzü',
     description: 'Saç dökülmesi, cilt yorgunluğu ve ince çizgiler için mezoterapi. Kişiye özel kokteyl, 4-6 seans. Beylikdüzü Kavaklı’da Dr. İzzet Gök ile.',
     keywords: ['saç mezoterapisi', 'beylikdüzü saç mezoterapi', 'saç dökülmesi tedavisi beylikdüzü',
                'cilt mezoterapisi', 'mezoterapi beylikdüzü', 'dr izzet gök'],

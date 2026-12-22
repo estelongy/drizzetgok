@@ -92,7 +92,7 @@ const FAQ = [
 
 const BeylikduzuSiviYuzGerme = () => {
   useSeo({
-    title: 'Beylikdüzü Sıvı Yüz Germe: Bıçaksız | Dr. İzzet Gök',
+    title: 'Beylikdüzü Sıvı Yüz Germe: Bıçaksız',
     description:
       'Ameliyatsız yüz germe: 8 nokta tekniğiyle botoks ve dolgu birlikte. Kavaklı’daki klinikte ücretsiz ön görüşme.',
     canonical: CANONICAL,

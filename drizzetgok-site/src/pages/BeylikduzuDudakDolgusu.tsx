@@ -93,7 +93,7 @@ const FAQ = [
 
 const BeylikduzuDudakDolgusu = () => {
   useSeo({
-    title: 'Beylikdüzü Dudak Dolgusu: Doğal | Dr. İzzet Gök',
+    title: 'Beylikdüzü Dudak Dolgusu: Doğal',
     description:
       'Şişkin değil dengeli. Önce ölçeriz, gerekmiyorsa “gerek yok” deriz. Kavaklı’daki klinikte ücretsiz ön görüşme.',
     canonical: CANONICAL,

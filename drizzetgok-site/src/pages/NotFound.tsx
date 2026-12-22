@@ -4,7 +4,7 @@ import { useSeo } from '../hooks/useSeo';
 
 const NotFound = () => {
   useSeo({
-    title: 'Sayfa bulunamadı (404) | Dr. İzzet Gök',
+    title: 'Sayfa bulunamadı (404)',
     description: 'Aradığınız sayfa bulunamadı. Ana sayfaya dönün veya WhatsApp üzerinden bize ulaşın.',
     noindex: true,
   });

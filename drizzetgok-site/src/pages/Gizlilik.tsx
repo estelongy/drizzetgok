@@ -6,7 +6,7 @@ const GUNCELLEME = '4 Aralık 2026';
 
 const Gizlilik = () => {
   useSeo({
-    title: 'Gizlilik Politikası | Dr. İzzet Gök',
+    title: 'Gizlilik Politikası',
     description:
       'Dr. İzzet Gök muayenehanesinin kişisel veri işleme, saklama ve koruma esasları; KVKK kapsamındaki haklarınız ve başvuru yolları.',
   });

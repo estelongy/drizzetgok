@@ -26,7 +26,7 @@ function groupGuidesByCategory(guides: GuideData[]): [string, GuideData[]][] {
 
 const GuideList = () => {
   useSeo({
-    title: 'Medikal Estetik Rehberi — Botoks, Dolgu ve Daha Fazlası | Dr. İzzet Gök',
+    title: 'Medikal Estetik Rehberi — Botoks, Dolgu ve Daha Fazlası',
     description:
       'Botoks, dolgu ve medikal estetik uygulamaları hakkında bilimsel dayanaklı, anlaşılır rehberler. Dr. İzzet Gök kontrolünde, güvenilir bilgi.',
     canonical: 'https://www.drizzetgok.com/rehber',

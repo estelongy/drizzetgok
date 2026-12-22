@@ -93,7 +93,7 @@ const FAQ = [
 
 const BeylikduzuBotoks = () => {
   useSeo({
-    title: 'Beylikdüzü Botoks: Donuk Değil Doğal | Dr. İzzet Gök',
+    title: 'Beylikdüzü Botoks: Donuk Değil Doğal',
     description:
       'Donuk yüz değil, dinlenmiş yüz. Kavaklı’daki klinikte kişiye özel doz, 18 yıllık hekim. Ücretsiz ön görüşme.',
     canonical: CANONICAL,

@@ -264,7 +264,7 @@ export const DOGAL_ESTETIK_DEEPDIVE: DeepDiveSection[] = [
     title: 'Bilim "Doğal Estetik"e Nasıl Bakıyor?',
     matchHeading: '2. Doğal sonuç için bilim ne der?',
     ready: true,
-    metaTitle: 'Bilim "Doğal Estetik"e Nasıl Bakıyor? | Dr. İzzet Gök',
+    metaTitle: 'Bilim "Doğal Estetik"e Nasıl Bakıyor?',
     excerpt:
       'Bir estetik sonuç ne zaman "doğal" sayılır ve bilim bunu nasıl ölçüyor? Doğallığın ölçümü, kimin gözünden değerlendirildiği ve sınırları üzerine bilimsel bir bakış.',
     body: (
@@ -632,7 +632,7 @@ export const DOGAL_ESTETIK_DEEPDIVE: DeepDiveSection[] = [
     title: 'Kişinin "Normali" Nedir?',
     matchHeading: '3. Kişinin "normali" nedir?',
     ready: true,
-    metaTitle: 'Kişinin "Normali" Nedir? Doğal Estetikte Bireysel Referans | Dr. İzzet Gök',
+    metaTitle: 'Kişinin "Normali" Nedir? Doğal Estetikte Bireysel Referans',
     excerpt:
       'Herkese uyan tek bir "normal" ya da "ideal yüz" var mı? Doğal estetikte kişinin kendi anatomisi, zaman çizgisi ve işlevine göre bireysel referansın nasıl belirlendiğine bilimsel bir bakış.',
     body: (
@@ -986,6 +986,444 @@ export const DOGAL_ESTETIK_DEEPDIVE: DeepDiveSection[] = [
           <li>Frank K, Moellhoff N, Swift A, Green JB. In search of the most attractive lip proportions and lip volume: an eye tracking- and survey-based investigation. <em>Plastic and Reconstructive Surgery.</em> 2022;150(2):301-308.</li>
           <li>Mandavia R, D'Souza H, Rupasinghe T ve ark. An evidence-based pathway for body dysmorphic disorder in facial aesthetics. <em>Facial Plastic Surgery.</em> 2024;40(5):581-590.</li>
           <li>Pikoos TD, Rossell SL, Tzimas N, Buzwell S. Assessing unrealistic expectations in clients undertaking minor cosmetic procedures: the development of the Aesthetic Procedure Expectations Scale (ASPECT). <em>Facial Plastic Surgery &amp; Aesthetic Medicine.</em> 2021;23(4):263-269.</li>
+        </ul>
+      </>
+    ),
+  },
+  {
+    slug: 'dogal-estetikte-yaslanmayi-onarmak',
+    title: 'Yaşlanmayı Onarmak',
+    matchHeading: '4. Yaşlanmayı onarmak',
+    ready: true,
+    metaTitle: 'Yaşlanmayı Onarmak: Yüz Nasıl Yaşlanır, Doğal Onarım Ne Demek?',
+    excerpt:
+      'Yüz tek bir dokuda değil, birçok katmanda birden yaşlanır. Her gölge hacim kaybı değildir; doğal onarım, yaşlanmayı geri çevirmek değil iyi yönetmektir.',
+    body: (
+      <>
+        <p className="text-lg text-slate-600 mb-6">
+          Yaşlanan yüz yalnızca hacmini kaybeden bir yüz değildir. Bu bölümde yüzün nasıl ve neden
+          yaşlandığını, bir yüze bakarken neyi okumak gerektiğini ve "doğal onarım"ın gerçekte ne
+          anlama geldiğini, her adımın kanıtını birlikte inceliyoruz.
+        </p>
+
+        {/* Açılış şeması: yüzün katmanları, yüzeyden derine */}
+        <div className="my-8 rounded-2xl border border-slate-200 bg-slate-50 p-6">
+          <p className="text-center text-sm font-semibold uppercase tracking-wide text-slate-500 mb-2">
+            Yüzün katmanları
+          </p>
+          <p className="text-center text-xs text-slate-400 mb-5">en yüzeyden en derine</p>
+          <div className="space-y-2">
+            {[
+              { n: '1', t: 'Cilt', d: 'en yüzeysel örtü' },
+              { n: '2', t: 'Yüzeyel yağ (cilt altı)', d: 'cilde dolgunluk veren yağ' },
+              { n: '3', t: 'Kas / SMAS', d: 'mimik kasları ve onları saran fibröz ağ' },
+              { n: '4', t: 'Derin yağ', d: 'kasın altındaki, yapıyı içeriden destekleyen yağ' },
+              { n: '5', t: 'Periost / kemik', d: 'en derin, temel iskelet' },
+            ].map((x) => (
+              <div key={x.n} className="flex items-center gap-3 rounded-xl bg-white border border-slate-200 px-4 py-2.5">
+                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-800 text-xs font-semibold text-white">{x.n}</span>
+                <span className="font-semibold text-slate-800 text-sm w-44 shrink-0">{x.t}</span>
+                <span className="text-slate-500 text-sm">{x.d}</span>
+              </div>
+            ))}
+          </div>
+          <p className="text-center text-slate-600 text-sm mt-5 max-w-xl mx-auto">
+            Dikkat edin:<strong> yağ tek bir yerde değildir;</strong> kasın hem üstünde (yüzeyel)
+            hem altında (derin) bulunur. <strong>Destek bağları (ligamentler)</strong> ise ayrı bir
+            katman değil, bu katmanları dikey olarak kemiğe bağlayan askı yapılarıdır. Bütün bu
+            katmanlar sıra sıra değil, <strong>aynı dönemde ve birbirini etkileyerek</strong> yaşlanır.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-8 mb-3">1. Yüz tek bir dokuda değil, birçok katmanda yaşlanır</h3>
+        <p>
+          Yaşlanmayı çoğu zaman tek bir şeye bağlarız: "cildim sarktı", "kırışıklık geldi", "yüzüm
+          çöktü". Oysa yüz; kemik, bağ dokusu, kas, yağ ve cilt gibi üst üste duran katmanlardan
+          oluşur. "Önce şu, sonra bu yaşlanır" diye sabit bir sıra yoktur; değişimin başlangıcı,
+          hızı ve derecesi her bölgede ve her kişide farklıdır. Aşağıda her katmanın yaşlanmaya nasıl
+          katkıda bulunduğunu tek tek görelim.
+        </p>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">2. Yaşlanmada kemik de değişir</h3>
+        <p>
+          Yüzün temel desteği kemiktir ve kemik de yaşlanır. Zamanla yüz iskeletinde yeniden
+          şekillenme olur: bazı bölgeler geriler, bazı boşluklar genişler. Örneğin göz çevresi
+          boşluğu ve burun tabanındaki alan (pyriform alan) yaşla birlikte genişleyebilir. Bu, "kemik
+          erir" demek değildir; kemiğin biçimi ve açıları yeniden düzenlenir. Alttaki bu destek
+          değiştiğinde, üstteki yumuşak dokular da yerini ve görünümünü değiştirir.
+        </p>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">3. Yağ her yerde azalmaz, yer değiştirir</h3>
+        <p>
+          Yaşlanan yüz için en çok söylenen şey "hacmi azaldı"dır ve bu azalmanın büyük kısmı yağ
+          dokusundaki değişimden gelir. Ama gerçek daha ilginç: yüzdeki yağ her bölgede aynı şekilde
+          azalmaz. Yüzdeki yağ dokusu, ince zarlarla birbirinden
+          ayrılmış ayrı bölmeler halinde durur; bu yağ pedleri (yağ yastıkçıkları){' '}
+          <strong>derin</strong> (kemiğe yakın, yapıyı içeriden destekleyenler) ve{' '}
+          <strong>yüzeyel</strong> (cilde yakın, dolgunluğu verenler) olarak ikiye ayrılır.
+        </p>
+        <p>
+          Yaşlanmada bu iki tabaka aynı davranmaz. Çoğunlukla derin yağ yastıkçıkları (örneğin derin
+          yanak yağı) hacim kaybeder; bu da üstlerindeki yüzeyel yağ pedlerinin desteğini azaltır.
+          Desteğini yitiren yüzeyel yağ aşağı doğru kayar ya da toplanır. Sonuç: orta yüz üstte
+          boşalırken, aşağıda (çene hattı, nazolabial bölge) doluluk ya da sarkma izlenimi artar. Ama
+          bu kaymanın tek sorumlusu yağ değildir; yağı yerinde tutan destek bağlarının durumu da bu
+          tabloya katkıda bulunur. Bir sonraki başlıkta işte o destek sistemine bakacağız.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">Bir model, kesin gerçek değil</p>
+          <p className="text-slate-700">
+            Bu "derin tabakada boşalma, yüzeyel tabakada kayma" tablosu, literatürde psödopitozis
+            diye geçen bir modelle açıklanır; kesinleşmiş bir gerçek değil, önde gelen bir açıklamadır.
+            Önemi şu: yaşlanan yüz yalnızca hacmini kaybeden bir yüz değildir; hacmin hangi tabakada
+            azaldığı ve dokular arasındaki ilişki de değişir.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">4. Destek bağları (ligamentler): yüzün görünmez askı sistemi</h3>
+        <p>
+          Yüz yaşlanmasının en az konuşulan ama en belirleyici parçası, <strong>retaining ligamentler</strong>{' '}
+          (destek bağları ya da asıcı bağlar) diye anılan yapılardır. Bunlar yatay bir katman değildir;
+          yüzün en derin yerinden (kemiğin üzerindeki periost ya da derin fasya) başlayıp, aradaki yağ ve
+          kas katmanlarını dik olarak geçip cilde kadar uzanan lifli bağlardır. Yani katmanları birbirine
+          bağlayan dikey köprüler gibi düşünülebilir.
+        </p>
+        <p>
+          Bu bağların iki temel işlevi vardır. Birincisi: yumuşak dokuyu kemiğe <strong>askılar ve yerinde
+          tutar</strong>, yüzün sarkmadan durmasını sağlarlar. İkincisi: yüzdeki yağ bölmelerini birbirinden
+          <strong> ayıran duvarları</strong> oluştururlar. Önceki bölümde yüz yağının ayrı bölmeler halinde
+          durduğunu söylemiştik; işte o bölmeleri ayıran zarlar, bu bağların yüzeyel uzantılarıdır. Bu
+          bağların en güçlüsü elmacık bölgesindeki <strong>zigomatik ligamenttir</strong>; çene ve yanak
+          boyunca da başka destek bağları (masseterik, mandibular) bulunur.
+        </p>
+        <p>
+          Bu askı sistemi, yüzdeki oluk ve gölgelerin neden rastgele değil de hep <strong>belli
+          çizgilerde</strong> toplandığını açıklar: bir destek bağının tuttuğu yer sabit kalırken, hemen
+          yanındaki desteklenmeyen doku aşağı kaydığında, aradaki sınırda bir oluk belirir. Yani bir oluk
+          çoğu zaman "oraya hacim eksik" demek değildir; bir destek haritasının dışa yansımasıdır.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">"Bağlar gevşer" ne kadar doğru?</p>
+          <p className="text-slate-700">
+            Yaygın anlatı, bu bağların yaşla gevşeyip uzadığı ve sarkmaya yol açtığı yönündedir. Ama kanıt
+            tek yönlü değildir: ultrason ve kadavra ölçümlerine dayanan bazı yeni çalışmalar, bu bağların
+            boyutunda ve mekanik özelliklerinde yaşa bağlı belirgin bir değişiklik bulamamıştır. Bu
+            araştırmalara göre asıl değişen çoğu zaman bağların kendisi değil, altlarındaki{' '}
+            <strong>kemik zeminidir</strong>: kemik geriledikçe, aynı bağın tutturulduğu nokta yer değiştirir
+            ve doku farklı asılır. Yani "bağ gevşedi" dediğimiz tablo, büyük olasılıkla bağ, kemik ve yağın
+            birlikte değişmesinin ortak sonucudur; tek bir yapıya yüklemek doğru olmaz.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">5. Kaslar: hareketin yüze bıraktığı iz</h3>
+        <p>
+          Yüzün mimik kasları (ve onları saran SMAS denen fibröz tabaka) iki ayrı şekilde yaşlanmaya
+          katkıda bulunur. Bir yandan, yıllarca tekrarlanan mimikler üstteki cilde kalıcı çizgiler olarak
+          yansır; başlangıçta yalnızca hareket ederken beliren çizgiler, zamanla yüz dururken de kalır
+          (dinamik kırışıklığın statik hale gelmesi). Öte yandan kasların kendi hacmi, tonusu ve çevre
+          dokuyla ilişkisi de yaşla değişir. Bu yüzden yüz yaşlanması yalnızca durağan bir fotoğrafta
+          değil, kişi konuşurken ve gülümserken de okunur.
+        </p>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">6. Cilt: en çok suçlanan, ama çoğu zaman en masum katman</h3>
+        <p>
+          Cilt, tüm bu alttaki değişimlerin üzerine serilen en dış katmandır. Elbette kendi başına da
+          yaşlanır: yıllar içinde incelir, kolajen ve elastik lif yapısı değişir, esnekliği azalır.
+          Ama önemli olan şu: cildin gevşek görünmesi her zaman cildin kendi sorunu değildir. Çoğu
+          zaman cilt, altındaki değişen kemiğin, yer değiştiren yağ yastıkçıklarının ve gevşeyen
+          bağların üzerine "fazla gelen bir örtü" gibi davranır. Alttaki zemin küçülünce, üstteki aynı
+          miktarda cilt bol kalır ve sarkmış gibi görünür. Bu yüzden cildin en görünür katman olması,
+          sorunun kaynağı olduğu anlamına gelmez; çoğu zaman sadece, altta olup biteni en açık gösteren
+          yüzeydir.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-emerald-400 bg-emerald-50/60 p-5">
+          <p className="font-semibold text-emerald-900 mb-1">Buraya kadarın özeti</p>
+          <p className="text-slate-700">
+            Yaşlanan yüz, yalnızca hacmini kaybeden ya da cildi sarkan bir yüz değildir. Kemik, bağ
+            dokusu, kas, yağ ve cilt; hepsi aynı anda, birbirini etkileyerek değişen bir bütündür. Bu
+            yüzden iyi bir değerlendirme tek bir şeyin peşine düşmez; hangi katmanda, neyin, ne kadar
+            değiştiğini birlikte okur.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">7. Herkes aynı hızda yaşlanmaz</h3>
+        <p>
+          Aynı yaşta iki kişinin yüzü neden çok farklı görünebilir? Çünkü yaşlanma yalnızca takvimle
+          ilerlemez. Bilim, yüz yaşlanmasını iki büyük gruba ayırır: <strong>biyolojik</strong> (kendi
+          bedenimizden gelen, büyük ölçüde kaçınılmaz) ve <strong>çevresel</strong> (çevre ve yaşam
+          tarzından gelen, kısmen bizim elimizde olan) yaşlanma.
+        </p>
+        <div className="my-6 overflow-hidden rounded-2xl border border-slate-200">
+          <div className="grid grid-cols-2 text-sm">
+            <div className="bg-slate-50 p-4 border-r border-slate-200">
+              <p className="font-semibold text-slate-800 mb-2">Biyolojik (elimizde değil)</p>
+              <ul className="text-slate-600 space-y-1 list-disc pl-4">
+                <li>Yaş (ana etken)</li>
+                <li>Genetik yapı</li>
+                <li>Hormonlar (örn. menopozda östrojen düşüşü)</li>
+                <li>Hücresel yıpranma, oksidatif stres</li>
+              </ul>
+            </div>
+            <div className="bg-white p-4">
+              <p className="font-semibold text-slate-800 mb-2">Çevresel (kısmen elimizde)</p>
+              <ul className="text-slate-600 space-y-1 list-disc pl-4">
+                <li>Güneş (UV)</li>
+                <li>Sigara</li>
+                <li>Hava kirliliği</li>
+                <li>Beslenme, alkol, uyku düzeni</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <p>
+          İki grup birbirinden bağımsız değildir; bir araya geldiğinde yaşlanmayı daha da
+          hızlandırırlar. Biyolojik etkenlerin çoğunu değiştiremeyiz. Ama çevresel etkenlerin bir kısmı,
+          hız üzerinde gerçekten söz sahibi olduğumuz yerdir.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">Menopoz ve hormonlar üzerine bir not</p>
+          <p className="text-slate-700">
+            Menopozda östrojenin azalması, cildin kolajen içeriğini, kalınlığını ve esnekliğini
+            ölçülebilir biçimde etkiler. Hormon tedavisinin bu değişimler üzerinde olumlu etki
+            gösterebileceğini bildiren çalışmalar vardır; ancak kanıtlar tutarsızdır, bazı çalışmalar
+            belirgin bir fark bulmamıştır. Daha önemlisi, hormon tedavisi bir cilt ya da estetik
+            tedavisi değildir; kullanımı menopoz tablosunun bütünü ve kişiye özel yarar-risk dengesi
+            değerlendirilerek, ilgili hekim tarafından belirlenir. Cildi güzelleştirmek amacıyla hormon
+            tedavisi önerilmez.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">8. En güçlü iki çevresel etken: güneş ve sigara</h3>
+        <p>
+          Güneş ve sigara aynı temel mekanizma üzerinden iş görür. Her ikisi de cilt hücrelerini,
+          kolajeni parçalayan enzimleri (özellikle <strong>MMP-1</strong> adlı bir kollajenaz) daha
+          çok üretmeye yönlendirir; yani enzimin sentezini artırır. Kolajen, cildin desteğini ve
+          gerginliğini sağlayan ana proteindir; yapımı azalıp yıkımı hızlanınca cilt desteğini
+          yitirir.
+        </p>
+        <p>
+          <strong>Güneş (UV):</strong> Ultraviyole ışınlar deride serbest radikaller oluşturur, kolajen
+          yıkan enzimlerin üretimini artırır ve zamanla kolajen ile elastik lif yapısını bozar. Dışarıya yansıması
+          erken ve derin kırışıklıklar, ciltte renk düzensizliği ve esneklik kaybıdır. Hatta yüzdeki
+          görünür yaşlanmanın büyük bölümünün güneş etkisine (fotoyaşlanma) bağlı olduğu söylenir.
+        </p>
+        <p>
+          <strong>Sigara:</strong> Sigara da oksidatif stresi artırır, kolajen yapımını baskılar ve aynı
+          yıkıcı enzimlerin üretimini artırır. Ek olarak cildin damar yapısını ve kan akımını etkileyerek dokunun
+          beslenmesini ve onarımını zorlaştırır. Sonuç, soluk cilt tonu, belirginleşen ince çizgiler ve
+          genel bir yıpranma görünümüdür.
+        </p>
+        <p>
+          <strong>İkisi birlikte, toplamdan fazlasını yapar.</strong> İnsanlar üzerinde yapılan 83
+          kişilik bir çalışmada, hem ağır sigara içen hem yoğun güneşe maruz kalan kişilerde kırışıklık
+          riski, hiçbirine maruz kalmayanlara göre belirgin biçimde (bu grupta yaklaşık on bir kat) daha
+          yüksek bulundu. Laboratuvar çalışmaları da bu ikisinin bir arada, kolajen yıkan enzimi tek
+          başlarına olduğundan çok daha fazla artırabildiğini gösteriyor.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">"Kat" rakamlarına dikkat</p>
+          <p className="text-slate-700">
+            İnsan çalışmasındaki risk belirli bir gruptaki gözlemdir; laboratuvardaki enzim artışı ise
+            hücre ve doku modellerinde ölçülmüştür. Hiçbiri "yüzünüz şu kadar kat hızlı yaşlanır" diye
+            birebir çevrilemez. Verdikleri mesaj sayı değil, yön: güneş ve sigara yaşlanmayı hızlandırır,
+            ve birlikte daha da hızlandırır.
+          </p>
+        </div>
+        <div className="my-5 rounded-2xl border-l-4 border-emerald-400 bg-emerald-50/60 p-5">
+          <p className="font-semibold text-emerald-900 mb-1">Elimizdeki en temel adım</p>
+          <p className="text-slate-700">
+            Yaşın ilerlemesini durduramayız, ama onu hızlandıran etkenlerin bir kısmı elimizdedir.
+            Güneşten korunmak ve sigarayı bırakmak, herhangi bir işlemden önce gelen en temel adımlardır.
+            Çünkü hiçbir uygulama, devam eden bir yıpranmanın etkisini tam olarak geri alamaz.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">9. Önce zemini anlamak: her gölge hacim kaybı değildir</h3>
+        <p>
+          Şimdi asıl pratik soruya geliyoruz: bir yüze bakıp "burada ne var?" dediğimizde neyi
+          okumalıyız? En sık yapılan hata, görülen her çizgiyi, oluğu ya da gölgeyi doğrudan "eksik
+          hacim" diye yorumlamaktır. Oysa görünen şey, çoğu zaman tek bir nedenin değil, birkaç etkenin
+          birlikte sonucudur.
+        </p>
+        <p>
+          En iyi örnek, yanaktan ağız kenarına inen oluktur (nazolabial oluk). Bu oluk üç ayrı nedenden
+          kaynaklanabilir: gerçek hacim kaybı, doku ve bağların gevşemesi, ya da altındaki kasların
+          çekmesi. Yapılan çalışmalar, hastaların çoğunda bunların tek tek değil, birlikte rol oynadığını
+          gösteriyor. Aynı durum göz altı çukuru, gölgeler ve diğer oluklar için de geçerlidir.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">Ana ilke</p>
+          <p className="text-slate-700">
+            Bir çizginin ya da gölgenin görünmesi, o bölgeye hacim eklenmesi gerektiği anlamına gelmez.
+            Önce şu sorulmalıdır: bu görüntü neyin sonucu? Gerçek bir hacim kaybı mı, bir destek
+            gevşekliği mi, bir cilt değişikliği mi, yoksa bunların bir karışımı mı? Çünkü yanlış okunan bir
+            oluğa eklenen hacim, sorunu çözmek yerine yüzü ağırlaştırabilir ve doğallıktan uzaklaştırabilir.
+          </p>
+        </div>
+        <p>
+          İyi bir değerlendirme önce <strong>zemini</strong> okur: yüzeydeki çizgiden önce, onun altındaki
+          yapıya bakar. Kemik desteği nasıl, hangi yağ bölmeleri boşalmış, bağlar ne kadar gevşemiş, cilt
+          kalitesi ne durumda, kaslar nasıl çalışıyor. Ancak bu bütünü gördükten sonra "ne yapılmalı, hatta
+          yapılmalı mı?" sorusu anlamlı hale gelir.
+        </p>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">10. Her yaşlanma belirtisi hacim kaybı mıdır?</h3>
+        <p>
+          Gerçek bir hacim kaybı varsa, eksileni yerine koymak doğru ve etkili bir yaklaşımdır; hacim
+          replasmanı (dolgu) yerinde kullanıldığında iyi bir tedavidir. Yanlış olan replasmanın kendisi
+          değil, onu <strong>her belirtinin tek cevabı</strong> saymaktır: yani yüzde görülen her çizgiyi,
+          her gölgeyi, her gevşekliği otomatikman "eksilmiş hacim" diye okuyup her şeye dolgu düşünmektir.
+          Oysa gördük ki yaşlanma tek bir şey değildir. Yüzdeki yaşlanma belirtilerini üç ayrı eksende
+          değerlendirmek işe yarar; bunlar birbirinden bağımsız değildir, çoğu kişide aynı anda, farklı
+          derecelerde bulunur.
+        </p>
+        <div className="my-6 overflow-hidden rounded-2xl border border-slate-200">
+          <div className="grid grid-cols-1 sm:grid-cols-3 text-sm divide-y sm:divide-y-0 sm:divide-x divide-slate-200">
+            <div className="bg-slate-50 p-4">
+              <p className="font-semibold text-slate-800 mb-1">Hacim ve kontur</p>
+              <p className="text-slate-600">gerçek hacim kaybı, yağ bölmelerinin değişimi, kemik desteği</p>
+            </div>
+            <div className="bg-slate-50 p-4">
+              <p className="font-semibold text-slate-800 mb-1">Doku kalitesi</p>
+              <p className="text-slate-600">cildin yapısı, fotoyaşlanma, incelme, yüzey bozukluğu</p>
+            </div>
+            <div className="bg-slate-50 p-4">
+              <p className="font-semibold text-slate-800 mb-1">Sarkma</p>
+              <p className="text-slate-600">doku ve destek bağlarının gevşeyip yerçekimiyle aşağı inmesi</p>
+            </div>
+          </div>
+        </div>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">Otomatik eşleştirme yanlıştır</p>
+          <p className="text-slate-700">
+            "Hacim kaybı varsa dolgu, cilt kalitesi bozuksa biostimülatör" gibi otomatik bir eşleştirme
+            yanlıştır. Gerçek bir değerlendirme önce sorunu tanımlar, çözümü sonra düşünür. Aynı belirti
+            farklı kişilerde farklı yaklaşım gerektirebilir; ve bazı durumlarda en doğru seçenek, cerrahi bir
+            değerlendirme, bir cilt tedavisi, hatta hiçbir işlem yapmamak olabilir. Tedavi seçeneğini
+            belirleyen, belirtinin adı değil, o kişinin bütünüdür. Özellikle <strong>sarkmanın</strong> baskın
+            olduğu bir yüzde ısrarla hacim eklemek sık yapılan bir hatadır: sarkmış bir dokuya eklenen hacim,
+            sarkmayı çözmez; yüzü ağırlaştırır ve doğallıktan uzaklaştırır.
+          </p>
+        </div>
+        <div className="my-5 rounded-2xl border-l-4 border-rose-400 bg-rose-50/60 p-5">
+          <p className="font-semibold text-rose-900 mb-1">Önemli bir güvenlik notu</p>
+          <p className="text-slate-700">
+            Dolgu uygulamaları "basit ve risksiz" işlemler olarak görülmemelidir. Yüzün damar ağı yoğundur ve
+            dolgu maddesi istemsizce bir damara girerse ciddi sorunlar doğabilir: dokuya giden kan akımının
+            kesilmesi, cilt nekrozu (doku ölümü) ve nadiren, bir göz damarının etkilenmesiyle kalıcı görme
+            kaybı. Bu komplikasyonlar nadirdir, ama gerçektir ve bir kısmı geri dönüşsüzdür. Bu yüzden önemli
+            olan işlemin kendisi kadar, kimin yaptığıdır: sağlam anatomi bilgisi, doğru hasta seçimi, yetkin bir
+            uygulama ve bir sorun çıktığında hızlı müdahale edebilme kapasitesi. Hyaluronik asit dolgularında
+            erken fark edilen bir tıkanıklık çoğu zaman uygun müdahaleyle (çözücü enzim) geri döndürülebilir;
+            ama bu, ancak sorunun erkenden tanınması ve doğru yönetilmesiyle mümkündür.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">11. Kolajen uyarıcılar: ne yapar, ne yapmaz?</h3>
+        <p>
+          Son yılların en çok konuşulan uygulama grubu, "kolajen uyarıcılar" (biostimülatörler) diye
+          anılan maddelerdir. Dolgudan farkları şudur: dolgu bir boşluğu doğrudan doldurur, kolajen uyarıcı
+          ise dokuyu kendi kolajenini üretmeye teşvik etmeyi amaçlar. Bu fikir cazip, çünkü "yapay dolgu
+          değil, kendi dokun" izlenimi verir. Ama bu maddelerin ne yaptığını ve ne yapmadığını dürüstçe
+          ayırmak gerekir.
+        </p>
+        <p>
+          <strong>Ne yaparlar?</strong> Bu maddeler dokuya yerleştiğinde, çevrelerinde kontrollü bir
+          biyolojik yanıt başlatır: fibroblast denen hücreler uyarılır ve zamanla yeni kolajen üretilir. Bu
+          bir tahmin değil, ölçülmüş bir gerçektir. Kalsiyum hidroksiapatit (CaHA) adlı madde üzerine yapılan
+          bir doku çalışmasında, enjeksiyondan sonraki erken dönemde önce <strong>tip III kolajenin</strong>{' '}
+          (yeni, taze yapılan, daha ince kolajen), ilerleyen aylarda ise <strong>tip I kolajenin</strong>{' '}
+          (daha olgun, dayanıklı kolajen) arttığı gösterilmiştir. Aynı maddeyle yapılan bazı çalışmalarda
+          dokudaki <strong>elastin</strong> (cilde esnekliğini veren lif) miktarında da artış bildirilmiştir.
+          Yani dokuda gerçek bir yeniden yapılanma olur.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">Bu bulguyu abartmamak için dört sınır</p>
+          <ul className="text-slate-700 space-y-2 list-disc pl-5">
+            <li>Bu doku çalışması tek bir maddeyle (CaHA) yapılmıştır; sonucu bütün kolajen uyarıcılara doğrudan genellemek yanlıştır. Her madde farklı davranır.</li>
+            <li>Kolajenin dokuda artması, kişinin yüzünde otomatik olarak belirgin bir gençleşme sağlandığı anlamına gelmez. Mikroskop altında görülen değişim ile aynadaki sonuç aynı şey değildir.</li>
+            <li>Ölçülen zaman noktaları o çalışmanın takvimidir; "herkeste şu ayda şu olur" diye bir garanti değildir. Yanıt kişiye, maddeye ve uygulama biçimine göre değişir.</li>
+            <li>Elastin artışını bildiren insan çalışmaları küçük örneklidir ve çoğu kontrolsüzdür; artışın gerçek büyüklüğü belirsizdir. Bu maddelerin klinik etkinliğini inceleyen derlemeler de mevcut çalışmaların çoğunlukla az sayıda, birbirinden farklı ve kanıt kalitesi düşük olduğunu belirtir.</li>
+          </ul>
+        </div>
+        <p>
+          <strong>Ne yapmazlar?</strong> İşte en önemli kısım. Kolajen üretimini uyarmak, genç bir yüzü
+          yeniden üretmek değildir. Bu maddeler kaybolan kemiği geri getirmez, sarkmış bir yüzü toplamaz,
+          yaşlanmayı geri çevirmez. Yaptıkları, belirli dokusal değişikliklere katkıda bulunmaktır; bir yüzü
+          on yıl öncesine döndürmek değil.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-amber-400 bg-amber-50/60 p-5">
+          <p className="font-semibold text-amber-900 mb-1">"Rejeneratif" kelimesine dikkat</p>
+          <p className="text-slate-700">
+            Bir maddenin doku yanıtı ve kolajen üretimiyle ilişkili olması, onun yüzü "yenilediği" ya da
+            yaşlanmayı tersine çevirdiği anlamına gelmez. Bu kelime çoğu zaman gerçeğin anlattığından daha
+            büyük bir vaat taşır. Dürüst ifade şudur: kolajen uyarıcılar dokuyu destekleyebilir, ama bir
+            gençlik üretmez.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">12. Doğal onarım ne demektir, ne demek değildir?</h3>
+        <p>
+          Artık en baştaki soruya, donanımlı olarak dönebiliriz: "doğal onarım" gerçekte ne demektir? Önce ne
+          demek <strong>olmadığını</strong> söyleyelim, çünkü bu kelime çokça yanlış kullanılıyor. Doğal
+          onarım, yüzü on yıl öncesine döndürmek değildir. Yaşlanmayı durdurmak ya da tersine çevirmek
+          değildir. "Hiç yaptırmamış gibi" bir gençlik vaadi değildir. Bu vaatlerin hiçbiri bilimsel olarak
+          karşılanamaz; karşılanabilirmiş gibi sunulması, doğal estetiğin tam karşıtıdır.
+        </p>
+        <div className="my-5 rounded-2xl border-l-4 border-emerald-400 bg-emerald-50/60 p-5">
+          <p className="font-semibold text-emerald-900 mb-1">Doğal onarım nedir</p>
+          <p className="text-slate-700">
+            Doğal onarım, yaşlanmayı inkar etmek değil, onu iyi yönetmektir. Kişinin kendi yüzünü, kendi
+            yaşının ve kendi oranlarının içinde, dinlenmiş, sağlıklı ve kendisi gibi görünecek şekilde
+            desteklemektir. Amaç başka birine benzemek ya da yaşsız görünmek değil; aynı kişinin daha iyi bir
+            halini korumaktır.
+          </p>
+        </div>
+        <p>Bu yaklaşımın üç temel ilkesi vardır, ve üçü de bu rehberde tek tek işlendi:</p>
+        <p>
+          <strong>Önce anlamak, sonra düşünmek.</strong> İyi bir değerlendirme, yüzeydeki bir çizgiyi görüp
+          hemen çözüm aramaz. Önce sorar: bu görüntü neyin sonucu, hangi katmanda ne değişmiş, ve gerçekten
+          bir şey yapılmalı mı? Bazen en doğru karar, hiçbir şey yapmamaktır.
+        </p>
+        <p>
+          <strong>Bütünü görmek, parçayı değil.</strong> Yüz, tek tek düzeltilecek kusurlar listesi değildir.
+          Kemik, yağ, bağ dokusu, kas ve cilt bir bütün olarak değişir; bir bölgeye yapılan her müdahale,
+          komşu bölgeleri ve yüzün genel dengesini etkiler. Doğallık, parçaların değil bütünün korunmasıyla
+          sağlanır.
+        </p>
+        <p>
+          <strong>Sınırı bilmek.</strong> Her yöntemin yapabileceği ve yapamayacağı bellidir. Dolgu bir
+          boşluğu doldurur ama gevşekliği toplamaz; kolajen uyarıcı dokuyu destekler ama gençlik üretmez;
+          hiçbiri yaşlanmayı geri almaz. Bu sınırları bilmek, hastayı hayal kırıklığından ve aşırı işlemden
+          korur.
+        </p>
+        <div className="my-6 rounded-2xl bg-slate-900 p-6 text-slate-100">
+          <p className="leading-relaxed">
+            Sonuçta doğal estetik bir işlemler toplamı değil, bir bakış açısıdır: yüzü, sahibinin kimliğini
+            silmeden desteklemek. En iyi sonuç, bakan kişinin "ne yaptırmış?" diye değil, "ne kadar iyi
+            görünüyor" diye düşündüğü sonuçtur. Doğal onarım, işte bu dengeli, dürüst ve ölçülü yaklaşımın
+            adıdır.
+          </p>
+        </div>
+
+        <h3 className="font-serif text-xl font-bold text-slate-900 mt-10 mb-3">Kaynaklar</h3>
+        <ul className="text-base text-slate-500 space-y-1.5 list-disc pl-5">
+          <li>Shaw RB Jr, Kahn DM. Aging of the midface bony elements: a three-dimensional computed tomographic study. <em>Plastic and Reconstructive Surgery.</em> 2007;119(2):675-681.</li>
+          <li>Shaw RB Jr, Katzel EB, Koltz PF ve ark. Aging of the facial skeleton: aesthetic implications and rejuvenation strategies. <em>Plastic and Reconstructive Surgery.</em> 2011;127(1):374-383.</li>
+          <li>Rohrich RJ, Pessa JE. The fat compartments of the face: anatomy and clinical implications for cosmetic surgery. <em>Plastic and Reconstructive Surgery.</em> 2007;119(7):2219-2227.</li>
+          <li>Alghoul M, Codner MA. Retaining ligaments of the face: review of anatomy and clinical applications. <em>Aesthetic Surgery Journal.</em> 2013;33(6):769-782.</li>
+          <li>Mendelson BC, Jacobson SR. Surgical anatomy of the midcheek: facial layers, spaces, and the midcheek segments. <em>Clinics in Plastic Surgery.</em> 2008;35(3):395-404.</li>
+          <li>Wan D, Amirlak B, Rohrich R, Davis K. The clinical importance of the fat compartments in midfacial aging. <em>Plastic and Reconstructive Surgery Global Open.</em> 2013;1(9):e92. (ligamentlerin yaşla değişimi tartışmalı)</li>
+          <li>Mendelson B, Wong CH. Changes in the facial skeleton with aging: implications and clinical applications in facial rejuvenation. <em>Aesthetic Plastic Surgery.</em> 2012;36(4):753-760.</li>
+          <li>Yin L, Morita A, Tsuji T. Skin aging induced by ultraviolet exposure and tobacco smoking: evidence from epidemiological and molecular studies. <em>Photodermatology, Photoimmunology &amp; Photomedicine.</em> 2001;17(4):178-183.</li>
+          <li>Farage MA, Miller KW, Elsner P, Maibach HI. Intrinsic and extrinsic factors in skin ageing: a review. <em>International Journal of Cosmetic Science.</em> 2008;30(2):87-95.</li>
+          <li>Krutmann J, Bouloc A, Sore G ve ark. The skin aging exposome. <em>Journal of Dermatological Science.</em> 2017;85(3):152-161.</li>
+          <li>Rzepecki AK, Murase JE, Juran R ve ark. Estrogen-deficient skin: the role of topical therapy. <em>International Journal of Women's Dermatology.</em> 2019;5(2):85-90. (menopoz ve cilt; kanıt sınırlı)</li>
+          <li>Signori R ve ark. Efficacy and safety of poly-L-lactic acid in facial aesthetics: a systematic review. <em>Polymers.</em> 2024;16(18):2564. (kanıt kalitesi çoğunlukla düşük)</li>
+          <li>Yutskovskaya YA, Kogan EA. Improved neocollagenesis and skin mechanical properties after injection of diluted calcium hydroxylapatite: a split-face histomorphologic study. <em>Journal of Drugs in Dermatology.</em> 2014. (CaHA; karşılaştırmalı, kulak arkası biyopsi)</li>
+          <li>Van Loghem J, Yutskovskaya YA, Werschler WP. Calcium hydroxylapatite: over a decade of clinical experience. <em>Journal of Clinical and Aesthetic Dermatology.</em> 2015;8(1):38-49.</li>
+          <li>DeLorenzi C. Complications of injectable fillers, part 2: vascular complications. <em>Aesthetic Surgery Journal.</em> 2014;34(4):584-600.</li>
+          <li>Goodman GJ, Magnusson MR, Callan P ve ark. A consensus on minimizing the risk of hyaluronic acid filler-induced vascular occlusion. <em>Journal of Cosmetic Dermatology.</em> 2020;19(8):1838-1846.</li>
         </ul>
       </>
     ),

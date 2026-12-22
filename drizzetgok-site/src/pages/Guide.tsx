@@ -171,34 +171,59 @@ function Block({ block, dropCap, onDeepDive, deepDiveTitle }: { block: GuideBloc
         </div>
       );
 
-    case 'comparison':
+    case 'comparison': {
+      // TARAFSIZ KIYAS — ölçüldü 22 Aralık 2026.
+      // Bu blok eskiden sol tarafı HER ZAMAN yeşil+✓, sağ tarafı kırmızı+✗ basıyordu.
+      // "Kimlere uygun / ertelenmesi gerekenler" için doğru, ama iki meşru ürünü
+      // (PCL ↔ CaHA/PLLA, HA ↔ biyostimülatör, enjeksiyon ↔ ameliyat) kıyaslarken
+      // birini üstün gösteriyordu: aynı özellik ("hyaluronidaz ile çözülemez")
+      // solda ✓, sağda ✗ çıkıyordu. Hekim üçünü de kullanıyor; hastaya PLLA
+      // önerdiğinde site "kötü" diyordu. Sağlık reklamında ürün kıyaslayıp birini
+      // üstün göstermek ayrıca kırmızı çizgi.
+      const tarafsiz = block.tarafsiz ?? false;
+      const solKutu = tarafsiz
+        ? 'bg-slate-50 border border-slate-200 rounded-2xl p-6'
+        : 'bg-emerald-50 border border-emerald-100 rounded-2xl p-6';
+      const sagKutu = tarafsiz
+        ? 'bg-slate-50 border border-slate-200 rounded-2xl p-6'
+        : 'bg-rose-50 border border-rose-100 rounded-2xl p-6';
+      const solBaslik = tarafsiz ? 'text-slate-800' : 'text-emerald-800';
+      const sagBaslik = tarafsiz ? 'text-slate-800' : 'text-rose-800';
+      const solIsaret = tarafsiz ? 'text-slate-400' : 'text-emerald-500';
+      const sagIsaret = tarafsiz ? 'text-slate-400' : 'text-rose-500';
       return (
         <div className="mb-12">
           <h2 id={slugify(block.heading)} className={`${H2} mb-6`}>{block.heading}</h2>
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-emerald-50 border border-emerald-100 rounded-2xl p-6">
-              <h3 className="flex items-center gap-2 font-semibold text-lg text-emerald-800 mb-4">
-                <CheckCircle className="w-5 h-5" /> {block.leftTitle}
+            <div className={solKutu}>
+              <h3 className={`flex items-center gap-2 font-semibold text-lg ${solBaslik} mb-4`}>
+                {tarafsiz ? null : <CheckCircle className="w-5 h-5" />} {block.leftTitle}
               </h3>
               <ul className="space-y-2.5">
                 {block.left.map((l, i) => (
-                  <li key={i} className="flex items-start gap-2 text-base text-slate-700"><span className="text-emerald-500 mt-0.5">✓</span> {l}</li>
+                  <li key={i} className="flex items-start gap-2 text-base text-slate-700"><span className={`${solIsaret} mt-0.5`}>{tarafsiz ? '•' : '✓'}</span> {l}</li>
                 ))}
               </ul>
             </div>
-            <div className="bg-rose-50 border border-rose-100 rounded-2xl p-6">
-              <h3 className="flex items-center gap-2 font-semibold text-lg text-rose-800 mb-4">
-                <XCircle className="w-5 h-5" /> {block.rightTitle}
+            <div className={sagKutu}>
+              <h3 className={`flex items-center gap-2 font-semibold text-lg ${sagBaslik} mb-4`}>
+                {tarafsiz ? null : <XCircle className="w-5 h-5" />} {block.rightTitle}
               </h3>
               <ul className="space-y-2.5">
                 {block.right.map((r, i) => (
-                  <li key={i} className="flex items-start gap-2 text-base text-slate-700"><span className="text-rose-500 mt-0.5">!</span> {r}</li>
+                  <li key={i} className="flex items-start gap-2 text-base text-slate-700"><span className={`${sagIsaret} mt-0.5`}>{tarafsiz ? '•' : '!'}</span> {r}</li>
                 ))}
               </ul>
             </div>
           </div>
+          {tarafsiz && (
+            <p className="mt-3 text-sm text-slate-500">
+              Hiçbiri diğerinden üstün değildir; hangisinin uygun olduğu kişiye, bölgeye ve beklenen süreye göre muayenede belirlenir.
+            </p>
+          )}
         </div>
       );
+    }
 
     case 'myths':
       return (

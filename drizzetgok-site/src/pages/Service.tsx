@@ -114,7 +114,7 @@ const Service = () => {
       : yerelLanding
         // Yarış var: konum kelimesi konum sayfasına bırakılır, burada işlemin
         // kendisi öne çıkar. "nedir" bilgi niyetini açıkça işaretler.
-        ? `${service.title}: Nedir, Kime Uygun${service.synonyms.length ? ' (' + service.synonyms[0] + ')' : ''} | Dr. İzzet Gök`
+        ? `${service.title}: Nedir, Kime Uygun${service.synonyms.length ? ' (' + service.synonyms[0] + ')' : ''}`
         : `${service.title} Beylikdüzü ${service.synonyms.length ? '(' + service.synonyms[0] + ')' : ''} | Dr. İzzet Gök`
       : 'Hizmet bulunamadı',
     description: service

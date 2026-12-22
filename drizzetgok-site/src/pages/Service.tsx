@@ -172,7 +172,10 @@ const Service = () => {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: 'https://www.drizzetgok.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Hizmetler', item: 'https://www.drizzetgok.com/hizmetlerimiz' },
+        // /hizmetlerimiz adresi YOK — route yalniz /hizmetlerimiz/:slug.
+        // Breadcrumb Google'a 404 veren bir ust sayfa gosteriyordu (olculdu 22 Aralik 2026).
+        // Hizmet listesinin gercek adresi /hizmetler.
+        { '@type': 'ListItem', position: 2, name: 'Hizmetler', item: 'https://www.drizzetgok.com/hizmetler' },
         { '@type': 'ListItem', position: 3, name: service.title, item: `https://www.drizzetgok.com/hizmetlerimiz/${service.slug}` },
       ],
     });

@@ -28,12 +28,12 @@ const SECTION_SEO: Record<string, { title: string; description: string; canonica
   },
   hizmetler: {
     title: 'Hizmetler: Botoks, Dolgu, Mezoterapi',
-    description: 'Beylikdüzü\'nde botoks (botox / Btx), yüz dolgu (filler), dudak dolgusu, sıvı yüz germe, full face estetik, mezoterapi, PRP ve cilt bakımı uygulamaları. Tüm medikal estetik hizmetlerin detayı.',
+    description: 'Beylikdüzü\'nde botoks, yüz ve dudak dolgusu, sıvı yüz germe, full face estetik, mezoterapi, PRP ve cilt bakımı. Tüm uygulamaların detayı.',
     canonical: 'https://www.drizzetgok.com/hizmetler',
   },
   iletisim: {
     title: 'İletişim ve Randevu | Dr. İzzet Gök Beylikdüzü',
-    description: 'Dr. İzzet Gök kliniğine WhatsApp, telefon veya kliniğe gelerek ulaşabilir, ücretsiz konsültasyon randevusu alabilirsiniz. Beylikdüzü, İstanbul. Pazartesi-Cumartesi 08:30-20:00.',
+    description: 'WhatsApp, telefon veya kliniğe gelerek ulaşabilir, ücretsiz ön görüşme randevusu alabilirsiniz. Beylikdüzü Kavaklı. Pazartesi-Cumartesi 08:30-20:00.',
     canonical: 'https://www.drizzetgok.com/iletisim',
   },
   sss: {

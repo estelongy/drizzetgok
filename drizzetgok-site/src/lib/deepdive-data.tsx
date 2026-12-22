@@ -266,7 +266,7 @@ export const DOGAL_ESTETIK_DEEPDIVE: DeepDiveSection[] = [
     ready: true,
     metaTitle: 'Bilim "Doğal Estetik"e Nasıl Bakıyor?',
     excerpt:
-      'Bir estetik sonuç ne zaman "doğal" sayılır ve bilim bunu nasıl ölçüyor? Doğallığın ölçümü, kimin gözünden değerlendirildiği ve sınırları üzerine bilimsel bir bakış.',
+      'Bir estetik sonuç ne zaman "doğal" sayılır, bilim bunu nasıl ölçüyor? Doğallığın ölçümü ve sınırları üzerine bilimsel bir bakış.',
     body: (
       <>
         <p className="text-lg text-slate-600 mb-6">
@@ -634,7 +634,7 @@ export const DOGAL_ESTETIK_DEEPDIVE: DeepDiveSection[] = [
     ready: true,
     metaTitle: 'Kişinin "Normali" Nedir? Doğal Estetikte Bireysel Referans',
     excerpt:
-      'Herkese uyan tek bir "normal" ya da "ideal yüz" var mı? Doğal estetikte kişinin kendi anatomisi, zaman çizgisi ve işlevine göre bireysel referansın nasıl belirlendiğine bilimsel bir bakış.',
+      'Herkese uyan tek bir "normal" ya da "ideal yüz" var mı? Kişinin kendi anatomisine göre bireysel referans nasıl belirlenir?',
     body: (
       <>
         <p className="text-lg text-slate-600 mb-6">
